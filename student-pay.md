@@ -18,4 +18,4 @@ If the course already started and the deadline passed, you are required to pay b
 
 ![](images/cocalc-student-pays-too-late.png)
 
-Note: if the student already has a subscription to CoCalc and has available upgrades, it is not necessary to pay the $14 fee; he/she can simply apply Member Hosting and Internet Access upgrades to the student project for the course in question.
+Note: if you already have a subscription to CoCalc and have available upgrades, it is not necessary to pay the $14 fee; you can simply apply Member Hosting and Internet Access upgrades to your student project for the course in question.
