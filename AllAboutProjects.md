@@ -74,7 +74,7 @@ In the next question, we'll discuss why you might want to upgrade a project.
 
 ### <a name="why-upgrade-a-project"/> Question: Why upgrade a project?
 
-There are many reasons that you might want to have an upgraded project, and paid subscriptions start at \$ 7 per month.
+There are many reasons that you might want to have an upgraded project, and paid subscriptions start at \$14 per month.
 
 * To give your project access to the internet. For example,
    * To download a software package from the internet.
