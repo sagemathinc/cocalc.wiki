@@ -6,7 +6,11 @@ YES.  Just see the due date by which the students have to pay to be at the end o
 
 ## I am a student and the teacher requires students to pay. How can I pay?
 
-You can pay a one-time fee of $14 (per course) to move your student project to a Member Hosting and enable Internet Access, as shown in the screenshots below. The teacher gives a deadline before which the course should be paid for by the student. This is visible below the top row when you open the project.
+You can pay a one-time fee of $14 (per course) to move your student project to a Member Hosting and enable Internet Access, as shown in the screenshots below.
+
+**To use the option for the one-time fee, you must open your student project for the course you are taking.** Student projects are named with the student name followed by the course title, like this: `Jane Doe - MATH 101`. If you don't see your course project listed under `Projects` when you login to CoCalc, it's possible that the instructor created your project using a different login (i.e. different email or name) than you are using, or that a login has been misspelled, or that you have not been added to the student list yet.
+
+The teacher sets a deadline for course payment by the student. The deadline visible below the top row when you open the project.
 
 ![](images/cocalc-student-pays-1.png)
 
