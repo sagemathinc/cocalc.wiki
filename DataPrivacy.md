@@ -28,6 +28,7 @@ CoCalc uses a number of third party services.
 
 * Gravatar by Automattic for avatar images ([privacy policy](https://automattic.com/privacy/))
    * shared: email address
+   * NOT used by CoCalc in any way unless user explicitly requests it.
 
 * Google GSuite for emails ([GSuite security](https://gsuite.google.com/intl/en/security/))
    * name, email address for emails sent or received by SageMath, Inc.
