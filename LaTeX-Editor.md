@@ -134,7 +134,7 @@ There is an extended example demonstrating how this works in the CoCalc Library.
 A CoCalc project is equivalent to a linux user account.
 Therefore, the texmf discovery mechanism works the same as on a local machine.
 By default, you should be able to put your own packages and styles into `~/texmf`.
-Afterwards, run `texhash ~/texmf` in a terminal file.
+Afterwards, you might have to run run `texhash ~/texmf` in a terminal or the little "Terminal command" textbox in "Files".
 
 Note: the `~` stands for the `HOME` directory, which is the root directory you see in the "Files"-listing.
 You can click the home icon to jump into the home directory.
