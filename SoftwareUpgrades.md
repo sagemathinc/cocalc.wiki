@@ -1,5 +1,14 @@
 This page contains notes about new software upgrades.
 
+## 2018-07-15
+- (new) R packages: [roperators](https://happylittlescripts.blogspot.com/2018/09/make-your-r-code-nicer-with-roperators.html) and a couple from [R Views 2018-07](https://rviews.rstudio.com/2018/08/27/july-2018-top-40-new-packages/)
+- (upd) bazel 0.17.1
+- (upd) nodejs 8.12 (+ npm package updates)
+- (upd) relaxing browser compatibility check specifically for newest Firefox 60.2 ESR
+- (upd) major changes in handling [RMarkdown](https://rmarkdown.rstudio.com/) files
+- (new) support for automatically processing [PythonTeX](https://ctan.org/pkg/pythontex) code in LaTeX documents
+- (new) additional Library entries for RMarkdown and LaTeX/PythonTeX examples
+
 ## 2018-09-11
 
 - (upd) [GAP 4.9.3](https://www.gap-system.org/)
