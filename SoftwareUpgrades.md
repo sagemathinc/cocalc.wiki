@@ -8,6 +8,7 @@ This page contains notes about new software upgrades.
 - (upd) major changes in handling [RMarkdown](https://rmarkdown.rstudio.com/) files
 - (new) support for automatically processing [PythonTeX](https://ctan.org/pkg/pythontex) code in LaTeX documents
 - (new) additional Library entries for RMarkdown and LaTeX/PythonTeX examples
+- (new) first iteration to support [LEAN](https://leanprover.github.io/)
 
 ## 2018-09-11
 
