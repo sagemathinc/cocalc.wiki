@@ -4,7 +4,12 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 **NOTE (Nov 2017):** It has been too hard to maintain this page, so it is very incomplete at present.
 
+## Fall 2018
+
+(... there is a lot of activity)
+
 ## Spring 2018
+
 1. [Math 3012L: Applied Combinatorics](http://scottsha.com/teach/3012spring18/math3012.html) - Shane Scott - Georgia Institute of Technology
 1. [Math 157: Intro to Mathematical Software](http://math.ucsd.edu/~kedlaya/math157) - Kiran Kedlaya - UCSD 
 1. Math 107: Mathematics of Modern Secure Communication - PLU
