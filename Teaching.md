@@ -8,6 +8,8 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 (... there is a lot of activity)
 
+1. [LIN 120: Language and Technology](https://github.com/CompLab-StonyBrook/lin120_public) - ? - Stony Brook Univ
+
 ## Spring 2018
 
 1. [Math 3012L: Applied Combinatorics](http://scottsha.com/teach/3012spring18/math3012.html) - Shane Scott - Georgia Institute of Technology
