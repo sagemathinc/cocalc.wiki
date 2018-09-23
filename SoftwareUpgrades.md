@@ -11,6 +11,7 @@ This page contains notes about new software upgrades.
 - (upd) LEAN (https://leanprover.github.io/) mathlib to rev `d0f1b21a9df64f`, located in `/ext/lean/lean-3.4.1-linux/mathlib/`.
 - (new/py2+py3) [pyLADvis](https://pyldavis.readthedocs.io/en/latest/readme.html)
 - (new) C++ 17 Jupyter kernel via [xeus-cling](https://github.com/QuantStack/xeus-cling/)
+- (upd) [SageMath](https://sagemath.org)  [release 8.4.beta6 2018-09-22](https://groups.google.com/d/topic/sage-release/lKuxjPFGWVw/discussion)
 
 
 ## 2018-07-15
