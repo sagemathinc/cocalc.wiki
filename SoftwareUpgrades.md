@@ -1,5 +1,18 @@
 This page contains notes about new software upgrades.
 
+## 2018-07-23
+
+- (upd) broad round of updating Anaconda 5 packages
+- (rem) Removal of PostgreSQL 9.6. We provide the 10.x series by default.
+  - for the purpose of [upgrading](https://www.postgresql.org/docs/10/static/pgupgrade.html), the old install is kept in `/usr/lib/postgresql/9.6/` for a little while.
+- (fix) pandas-datareader incompatibility resolved
+- (upd/py3) dask/distributed, SymPy 1.3, Numba 0.38.1/llvmlite, and pandas-datareader 0.7.0
+- (upd/py2) pandas 0.23.4 and pandas-datareader 0.7.0
+- (upd) LEAN (https://leanprover.github.io/) mathlib to rev `d0f1b21a9df64f`, located in `/ext/lean/lean-3.4.1-linux/mathlib/`.
+- (new/py2+py3) [pyLADvis](https://pyldavis.readthedocs.io/en/latest/readme.html)
+- (new) C++ 17 Jupyter kernel via [xeus-cling](https://github.com/QuantStack/xeus-cling/)
+
+
 ## 2018-07-15
 - (new) R packages: [roperators](https://happylittlescripts.blogspot.com/2018/09/make-your-r-code-nicer-with-roperators.html) and a couple from [R Views 2018-07](https://rviews.rstudio.com/2018/08/27/july-2018-top-40-new-packages/)
 - (upd) bazel 0.17.1
