@@ -8,6 +8,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 (... there is a lot of activity)
 
+1. [BIOL66021: Computational Approaches to Biology](https://www.bmh.manchester.ac.uk/biology/study/masters/bioinformatics-systems-biology/?pg=all&unit=BIOL60201&unitYear=1) - Jean Marc Schwartz / Simon Hubbard - Univ  of Manchester
 1. [LIN 120: Language and Technology](https://github.com/CompLab-StonyBrook/lin120_public) - ? - Stony Brook Univ
 
 ## Spring 2018
