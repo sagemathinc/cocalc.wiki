@@ -10,7 +10,8 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 1. [BIOL66021: Computational Approaches to Biology](https://www.bmh.manchester.ac.uk/biology/study/masters/bioinformatics-systems-biology/?pg=all&unit=BIOL60201&unitYear=1) - Jean Marc Schwartz / Simon Hubbard - Univ  of Manchester
 1. [LIN 120: Language and Technology](https://github.com/CompLab-StonyBrook/lin120_public) - ? - Stony Brook Univ
-1. PHY213 - Stellar structure & evolution - ? - University of Sheffield, UK
+1. PHY213: Stellar structure & evolution - ? - University of Sheffield, UK
+1. COM2004: Data Driven Computing - ? - University of Sheffield, UK
 
 ## Spring 2018
 
