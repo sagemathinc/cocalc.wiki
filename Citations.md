@@ -20,4 +20,7 @@ This is a list of articles citing CoCalc, or articles that were created with CoC
 
 * Carl Eberhart, **Revisiting the quadrisection problem of Jacob Bernoulli**, Nov. 2016, 
 https://arxiv.org/abs/1611.06658
+
+*  Brandon Williams, **The rings of Hilbert modular forms for ℚ(√29) and ℚ(√37)**, Sept 2018, https://arxiv.org/abs/1809.08623
+
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Citations)](https://github.com/igrigorik/ga-beacon)
