@@ -12,6 +12,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 1. [LIN 120: Language and Technology](https://github.com/CompLab-StonyBrook/lin120_public) - ? - Stony Brook Univ
 1. PHY213: Stellar structure & evolution - ? - University of Sheffield, UK
 1. COM2004: Data Driven Computing - ? - University of Sheffield, UK
+1. [Math 157: Intro to Mathematical Software](http://www.math.ucsd.edu/~kedlaya/math157/) - Peter Wear - UCSD
 
 ## Spring 2018
 
