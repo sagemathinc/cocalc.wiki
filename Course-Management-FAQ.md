@@ -21,7 +21,7 @@ See [I am a payment coordinator trying to pay for an instructor's course](I-am-a
 
 ## If I set up a course account for free, can some students use it for free while other students pay for upgraded access?
 
-See [If I set up a course...](if-i-set-up-a-course-account-for-free-can-some-students-use-it-for-free-while-other-students-pay-for-upgraded-access).
+See [If I set up a course...](student-pay#if-i-set-up-a-course-account-for-free-can-some-students-use-it-for-free-while-other-students-pay-for-upgraded-access).
 
 ## I am a student and the teacher requires students to pay. How can I pay?
 
