@@ -34,6 +34,7 @@ CoCalc uses a number of third party services.
    * name, email address for emails sent or received by SageMath, Inc.
 
 * Cloudflare DDOS protection ([GDPR info](https://www.cloudflare.com/gdpr/introduction/))
+   * manages data traffic from and to the cocalc.com service, but no structured user data is shared with them
 
 # FERPA Compliance
 
