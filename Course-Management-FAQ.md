@@ -39,6 +39,10 @@ See [CourseCopy](CourseCopy).
 
 See [Replacing a File That Was Already Assigned](Replacing-a-File-That-Was-Already-Assigned).
 
+## How do I remove a collaborator from student projects in a course I'm managing with CoCalc?
+
+See [Removing Collaborator from Student Projects](Removing-Collaborator-from-Student-Projects)
+
 ## I am a UCLA LS30 student and have a question.
 
 See [UCLA-LS30](UCLA-LS30).
