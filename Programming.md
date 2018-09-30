@@ -10,6 +10,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 * [I would like to create, compile and run a C program.](#cprog)
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 * [I would like to create, compile and run a Java program.](#java-prog)
+* [I would like a split browser window with code editing in one half and a command line terminal in the other.](#split-edit)
 * [I would like to use Octave](#octave)
 * [I would like to use Julia in a CoCalc worksheet](#useJulia)
 * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
@@ -111,6 +112,16 @@ public class HelloWorld {
 
 3. Run `java HelloWorld` to see the output.
 
+### <a name="split-edit"/>Question: I would like a split browser window with code editing in one half and a command line terminal in the other
+
+If you're editing a file (e.g., .rb or .c
+or  whatever) --- you can split the frame using the split buttons at upper right in the frame,
+then switch the frame type to "Terminal", and you'll get a terminal next to your file in the same
+directory.  This is exactly like in Emacs when you split a buffer,
+then type M-x shell.  This makes it easy to work with your code with a
+terminal and run it right there...  Here's a screenshot:
+
+![](images/split-edit.png)
 
 ### <a name="octave"/>Question: I would like to use Octave
 
