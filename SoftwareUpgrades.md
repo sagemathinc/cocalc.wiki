@@ -8,7 +8,7 @@ This page contains notes about new software upgrades.
 - (rem/ac5) removing broken `pandas-datareader` from anaconda5 (no update available yet, use Ubuntu's Python 3)
 - (new/npm) [tldr pages](https://tldr.sh/)
 
-## 2018-07-23
+## 2018-09-23
 
 - (upd) broad round of updating Anaconda 5 packages
 - (rem) Removal of PostgreSQL 9.6. We provide the 10.x series by default.
@@ -22,7 +22,7 @@ This page contains notes about new software upgrades.
 - (upd) [SageMath](https://sagemath.org)  [release 8.4.beta6 2018-09-22](https://groups.google.com/d/topic/sage-release/lKuxjPFGWVw/discussion)
 
 
-## 2018-07-15
+## 2018-09-15
 - (new) R packages: [roperators](https://happylittlescripts.blogspot.com/2018/09/make-your-r-code-nicer-with-roperators.html) and a couple from [R Views 2018-07](https://rviews.rstudio.com/2018/08/27/july-2018-top-40-new-packages/)
 - (upd) bazel 0.17.1
 - (upd) nodejs 8.12 (+ npm package updates)
