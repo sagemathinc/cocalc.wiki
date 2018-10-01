@@ -1,5 +1,13 @@
 This page contains notes about new software upgrades.
 
+## 2018-09-29
+
+- (upd) broad Linux software packages update, including minor updates to bazel, chrome, curl and python3.6
+- (upd/py3) "pip3" 18.0, seaborn 0.9.0, geopandas 0.4.0, and scikit-learn 0.20.0
+- (upd/py2) "pip2" 18.0, seaborn 0.9.0, tensorflow 1.10.1
+- (rem/ac5) removing broken `pandas-datareader` from anaconda5 (no update available yet, use Ubuntu's Python 3)
+- (npm) [tldr pages](https://tldr.sh/)
+
 ## 2018-07-23
 
 - (upd) broad round of updating Anaconda 5 packages
