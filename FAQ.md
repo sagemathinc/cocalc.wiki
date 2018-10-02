@@ -22,6 +22,8 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 
 See the [tutorial for anyone wanting to use CoCalc for teaching](https://tutorial.cocalc.com/).
 
+There is also an entire [FAQ dedicated to Course management](Course-Management-FAQ).
+
 ### <a name="python3"/>Question: How can I use Python3 by default in Sage worksheets?
 
 First, try putting this in a cell of a Sage worksheet:
