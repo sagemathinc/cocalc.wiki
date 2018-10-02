@@ -1,4 +1,6 @@
-**Linux shell in a browser tab**. The CoCalc terminal environment brings the Linux command line to you in a browser tab. It appears when you open a file with extension `.term`.
+This page introduces the main features of the CoCalc Terminal Environment.
+
+**Linux Shell in a Browser Tab.** The CoCalc terminal environment brings the Linux command line to you in a browser tab. It appears when you open a file with extension `.term`.
 
 **Extended Command Set.**
 In addition to the usual commands available at user level in [Ubuntu Linux](https://www.ubuntu.com/), there are command line programming interfaces for sage, python2, python3, R, gap, java, julia, and octave. There is an extensive list of added executables at the [CoCalc installed software list](https://cocalc.com/doc/software.html).
