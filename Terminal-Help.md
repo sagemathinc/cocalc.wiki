@@ -11,6 +11,8 @@ more than one user to enter commands and view results in the same session. It al
 
 **Multiple Terminals in a Single Browser Tab.** You can use buttons at upper right to split the terminal frame vertically or horizontally. The split defaults to the middle of the frame, but the dividing line can be dragged to give more space to one of the new frames and less to the other. You can continue splitting to get even more frames in a single browser tab. Click the `x` icon at upper left to close a frame.
 
+![](images/terminals4.png)
+
 **Terminal Environment in Split Frame with File Editor.** If you open a source code file in CoCalc for editing, for example a .sh, .py, .R, or .rb file, you can split the editor frame and add a command session. That way, you can easily move between editing and running the code. There's a screenshot of this at the [Programming](https://github.com/sagemathinc/cocalc/wiki/Programming#question-i-would-like-a-split-browser-window-with-code-editing-in-one-half-and-a-command-line-terminal-in-the-other-half) page in the [CoCalc wiki](https://github.com/sagemathinc/cocalc/wiki).
 
 **Anaconda Environment.** To use the [Anaconda data science platform](https://www.anaconda.com/), enter the command `anaconda5` in a terminal session. The shell prompt will change to notify you that you're now working in the default ("base") anaconda environment. To exit the
