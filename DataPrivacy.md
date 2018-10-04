@@ -23,7 +23,11 @@ CoCalc uses a number of third party services.
    * shared: name, email address, subscription data, account id
    * credit card information and associated data is only stored by Stripe
 
-* Appear.in video conferencing ([privacy policy](https://appear.in/information/tos/privacy-policy/))
+* ~~Appear.in video conferencing ([privacy policy](https://appear.in/information/tos/privacy-policy/))~~
+   * shared: no personal data is shared
+   * as of 2018-10-03, cocalc no longer embedds appear.in
+
+* (Jitsi Video Conferencing)[https://meet.jit.si/]
    * shared: no personal data is shared
 
 * Gravatar by Automattic for avatar images ([privacy policy](https://automattic.com/privacy/))
