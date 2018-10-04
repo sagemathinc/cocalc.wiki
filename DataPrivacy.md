@@ -27,7 +27,7 @@ CoCalc uses a number of third party services.
    * shared: no personal data is shared
    * as of 2018-10-03, cocalc no longer embedds appear.in
 
-* (Jitsi Video Conferencing)[https://meet.jit.si/]
+* [Jitsi Video Conferencing](https://meet.jit.si/) ([privacy policy](https://jitsi.org/meet/terms), the service is run by Atlassian)
    * shared: no personal data is shared
 
 * Gravatar by Automattic for avatar images ([privacy policy](https://automattic.com/privacy/))
