@@ -1,4 +1,19 @@
-This page contains notes about new software upgrades.
+This page contains notes about new software upgrades for the "default" environment.
+
+## 2018-10-06
+
+- (upd/enh) Julia 1.0.1 and associated [Julia Jupyter kernel](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/julia-1.ipynb?viewer=share)
+- (new) [Ada programming language](https://gcc.gnu.org/wiki/GNAT) ([Ada wikibook](https://en.wikibooks.org/wiki/Ada_Programming)), including syntax highlighting of `*.adb` files
+- (upd) overall Linux software update, in particular OpenCV libraries and `python-opencv`
+- (new/lib) `libopenblas-dev` for building C/Fortran code on top of it
+- (new/bin) screen, [powerline](https://powerline.readthedocs.io/en/latest/usage/shell-prompts.html), [glances](https://nicolargo.github.io/glances/), [docsify](https://docsify.js.org/#/?id=docsify), gnat (GNU Ada compiler)
+- (env) removing `TERM=screen` default environment variable
+- (env) global config file for `htop`
+- (new/py2,py3): `prettytable`
+- (chg) switching videochat from https://appear.in to https://meet.jit.si
+- (new/py3) [jupytext](https://github.com/mwouts/jupytext/), [notedown](https://github.com/aaren/notedown), [control](https://sourceforge.net/projects/python-control/), and [slycot](https://github.com/python-control/Slycot)
+- (upd/py3) jupyter nbconvert (just 5.3.1 to 5.4.0, but there could be [noticeable changes](https://nbconvert.readthedocs.io/en/latest/changelog.html#id1))
+- (bug/py) there are known issues with `mpl_toolkits/Basemap` -- please use Ubuntu's Python 3 environment.
 
 ## 2018-09-29
 
