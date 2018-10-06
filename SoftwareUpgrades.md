@@ -7,7 +7,7 @@ This page contains notes about new software upgrades for the "default" environme
 - (upd) overall Linux software update, in particular OpenCV libraries and `python-opencv`
 - (new/lib) `libopenblas-dev` for building C/Fortran code on top of it
 - (new/bin) screen, [powerline](https://powerline.readthedocs.io/en/latest/usage/shell-prompts.html), [glances](https://nicolargo.github.io/glances/), [docsify](https://docsify.js.org/#/?id=docsify), gnat (GNU Ada compiler)
-- (env) removing `TERM=screen` default environment variable
+- (env) changing `TERM=xterm-256color` default environment variable
 - (env) global config file for `htop`
 - (new/py2,py3): `prettytable`
 - (chg) switching videochat from https://appear.in to https://meet.jit.si
