@@ -3,6 +3,7 @@ This page contains notes about new software upgrades for the "default" environme
 ## 2018-10-06
 
 - (upd/enh) Julia 1.0.1 and associated [Julia Jupyter kernel](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/julia-1.ipynb?viewer=share)
+  * in a terminal, run `julia-1` to get the 1.0.1 release.
 - (new) [Ada programming language](https://gcc.gnu.org/wiki/GNAT) ([Ada wikibook](https://en.wikibooks.org/wiki/Ada_Programming)), including syntax highlighting of `*.adb` files
 - (upd) overall Linux software update, in particular OpenCV libraries and `python-opencv`
 - (new/lib) `libopenblas-dev` for building C/Fortran code on top of it
