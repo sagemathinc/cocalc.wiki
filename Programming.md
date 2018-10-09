@@ -21,6 +21,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
      * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
      * [How can I install Python packages from PyPi using pip?](#pip)
      * [I would like to develop a webserver in Python](#webserver)
+     * [I would like to run plotly in a Jupyter notebook](#jupyter-plotly)
 
 * R
      * [I would like to install new R packages.](#Rpack)
@@ -240,6 +241,12 @@ Just paste it into your browser.
 **IMPORTANT:** This web server is visible exactly to collaborators on your project and nobody else, and all communication is SSL encrypted.   Thus you can't use this method to create a general purpose webserver available to the world.  On the other hand, this is a good way to collaborate with a controlled group of people on development, without having to worry about security.
 
 If you just want an http view of your files, use the raw servers, which is already available by default at `https://cocalc.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality.
+
+### <a name="jupyter-plotly" /> Question: I would like to run `plotly` in a Jupyter notebook
+
+You need to run [Plotly](https://plot.ly/) plots in CoCalc under the **Plain Jupyter Server**. For more information, see the [Alternatives section of our Jupyter Classic / Modern wiki page](JupyterClassicModern#alternatives).
+
+Another option is to use the Plotly [Dash framework](https://plot.ly/products/dash/): here is a [working example running Dash from a CoCalc terminal](https://share.cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/DASH/dash-demo.py?viewer=share).
 
 ### <a name="Rpack" /> Question: I would like to install new R packages.
 
