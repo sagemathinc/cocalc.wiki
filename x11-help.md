@@ -13,23 +13,23 @@
 | `libreoffice`        |                                             | ?           |
 | `scribus`        |                                             | ?           |
 | `inkscape`        |                                             | ?           |
-| `wxmaxima`        |                                             | ?           |
+| `wxmaxima`        |  Computer algebra system Maxima        | ?           |
 | `lyx`        |                                             | ?           |
 | `kile`        |                                             | ?           |
 | `gedit`        |                                             | ?           |
 | `texstudio`        |                                             | ?           |
 | `tikzit`        |                                             | ?           |
-| `spyder3`        |                                             | ?           |
+| `spyder3`        |                                             | FAIL           |
 | `xpaint`        |                                             | ?           |
 | `gchempaint`        |                                             | ?           |
 | `dia`        |                                             | ?           |
-| `gitk`        |                                             | ?           |
+| `gitk`        |  Explore Git repository (in current directory)   | OK           |
 | `gitg`        |                                             | ?           |
-| RCommander    |  in R: `require(Rcmdr)`                     | ?           |
+| RCommander    |  in R: `require(Rcmdr)`                     | OK           |
 | `pspp`        |                                             | ?           |
-| `gnumeric`        |                                             | ?           |
+| `gnumeric`        |                                             | OK           |
 | `idle`        |                                             | ?           |
 | `jedit`        |                                             | ?           |
 | `gvim`        |                                             | ?           |
 | `auctex`        |                                             | ?           |
-| `spyder3`        |                                             | ?           |
+
