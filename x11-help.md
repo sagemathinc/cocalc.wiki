@@ -26,4 +26,10 @@
 | `gitk`        |                                             | ?           |
 | `gitg`        |                                             | ?           |
 | `Rcmndr`        |  in R: `require(Rcmdr)`                     | ?           |
-
+| `pspp`        |                                             | ?           |
+| `gnumeric`        |                                             | ?           |
+| `idle`        |                                             | ?           |
+| `jedit`        |                                             | ?           |
+| `gvim`        |                                             | ?           |
+| `auctex`        |                                             | ?           |
+| `spyder3`        |                                             | ?           |
