@@ -35,6 +35,7 @@
 
 * Advanced:
    * [Who Works on CoCalc](Team)
+   * [The role of Sagemath, Inc.](SageMathInc)
    * [How to Get Started with Sage Development on CoCalc](SageMath-Development-on-CoCalc), if they want to add new features to Sage itself or CoCalc.
    * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
    * The [CoCalc Developer FAQ](Developer-FAQ)
