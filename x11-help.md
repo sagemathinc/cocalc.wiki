@@ -26,9 +26,9 @@
 | `gitk`        |  Explore Git repository (in current directory)   | OK           |
 | `gitg`        |                                             | ?           |
 | RCommander    |  in R: `require(Rcmdr)`                     | OK           |
-| `pspp`        |                                             | ?           |
-| `gnumeric`        |                                             | OK           |
-| `idle`        |                                             | ?           |
+| `psppire`      |  PSPP is an open-source version of SPSS    | ?           |
+| `gnumeric`     |  Spreadsheet calculations and statistics  | OK           |
+| `idle`        |  Minimalistic Python IDE                   | ?           |
 | `jedit`        |                                             | ?           |
 | `gvim`        |                                             | ?           |
 | `auctex`        |                                             | ?           |
