@@ -13,7 +13,7 @@ In the initial screen layout, the source is on the left and a preview of the com
   * There are also buttons for printing and downloading the PDF.
 
 * Errors and Warnings
-* The **Errors and WArnings** frame lists all compilation errors and warnings, and other issues.
+* The **Errors and Warnings** frame lists all compilation errors and warnings, and other issues.
   Click on the line number link to jump to the corresponding line in the input code on the left and the preview on the right.
   _**LaTeX may fail to compile** (or only partially or in a wrong way) **if there are many errors**._
 * The **PDF - Native** view (not shown by default) shows you an embedded view of the compiled PDF file, using your browsers native PDF view. This might be broken if your browser has problems rendering the file inline – use the "PDF Preview" view instead.  Also, you can't double click on the Native view to move back to jump to the corresponding tex.
