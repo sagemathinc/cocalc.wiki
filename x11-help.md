@@ -32,4 +32,5 @@
 | `jedit`        |                                             | ?           |
 | `gvim`        |                                             | ?           |
 | `auctex`        |                                             | ?           |
+| `thunderbird`   | Email client                               | OK          |
 | `xedit`        | Old graphical text editor in X               | OK           |
