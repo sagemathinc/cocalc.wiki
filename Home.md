@@ -19,6 +19,8 @@
    * [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
    * **[Subscription, Payments and Pricing Information](Subscriptions)**
 
+* [Software Upgrades](SoftwareUpgrades)
+
 * [System Updates](System-Updates)
 
 * [What people are saying about CoCalc](quotes)
