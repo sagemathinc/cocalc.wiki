@@ -32,5 +32,7 @@
 | `jedit`        |                                             | ?           |
 | `gvim`        |                                             | ?           |
 | `auctex`        |                                             | ?           |
+| `firefox`        |  Web-browser                          | ?           |
+| `google-chrome`     |  Web-browser                          | ?           |
 | `thunderbird`   | Email client                               | OK          |
 | `xedit`        | Old graphical text editor in X               | OK           |
