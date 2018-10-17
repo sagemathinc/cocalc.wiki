@@ -1,6 +1,6 @@
 # What Software runs "under the hood" at CoCalc?
 
-The following software is used by CoCalc under the hood. It's either installed directly or slightly modified to fit into the infrastructure.
+The following software is used by CoCalc under the hood. It's either installed directly or slightly modified to fit into the infrastructure. Besides that, there is a [more detailed and fairly recent list](https://cocalc.com/doc/software.html) available.
 
 * [Sage](http://www.sagemath.org) - Sage is an open-source mathematics software system. It is the patron for CoCalc's name.
   * Inside Sage, there are [a lot of components](http://sagemath.org/links-components.html) bundled. Note, they maybe replace existing system-wide software like Python libraries and R. (i.e. there is a difference between `sage -R` vs. `R`, `sage -ipython` vs. `ipython` and of course, `sage -python` vs. `python`.)
