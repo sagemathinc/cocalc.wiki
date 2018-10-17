@@ -32,4 +32,4 @@
 | `jedit`        |                                             | ?           |
 | `gvim`        |                                             | ?           |
 | `auctex`        |                                             | ?           |
-
+| `xedit`        | Old graphical text editor in X               | OK           |
