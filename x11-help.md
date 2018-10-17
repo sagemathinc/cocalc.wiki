@@ -25,7 +25,7 @@
 | `dia`        |                                             | ?           |
 | `gitk`        |                                             | ?           |
 | `gitg`        |                                             | ?           |
-| `Rcmndr`        |  in R: `require(Rcmdr)`                     | ?           |
+| RCommander    |  in R: `require(Rcmdr)`                     | ?           |
 | `pspp`        |                                             | ?           |
 | `gnumeric`        |                                             | ?           |
 | `idle`        |                                             | ?           |
