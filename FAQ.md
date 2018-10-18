@@ -14,6 +14,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
 * [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
 * [CoCalc keeps saying that my clock is off. What should I do?](#clock-is-off)
+* [I created an account with the same email used to invite me to collaborate on a project. However, when I follow the link to open the project, I get the following message, "Showing only public files"](#invexp)
 * [Is it possible to nest cells in a CoCalc document (e.g., a sagews)?](#nestcells)
 * [Can I split the CoCalc browser tab to view two files, and not just two views of the same file?](#split-screen)
 * [What if my question isn't answered above?](#no-answer)
@@ -103,6 +104,10 @@ If none of the above helps, visit this link: http://browserspy.dk/date.php and t
 * your computer's operating system name and version
 * browser name and version
 * city where you are connecting from.
+
+### <a name="invexp"/> I created an account with the same email used to invite me to collaborate on a project. However, when I follow the link to open the project, I get the following message, "Showing only public files".
+
+Invitations expire after 14 days. Ask the project owner to invite you again.
 
 ### <a name="nestcells"/> Is it possible to nest cells in a CoCalc document (e.g., a sagews)?
 
