@@ -13,4 +13,9 @@ a problem using Sage, there are some resources available:
 
 * If you're in a class you may also want to ask your instructor questions about Sage.
 
+* There are also various SageMath books available online:
+
+  * [Sage for Undergraduates](http://www.gregorybard.com/Sage.html)
+  * [Computational Mathematics with SageMath](http://sagebook.gforge.inria.fr/english.html)
+
 **Note that CoCalc support is for questions regarding the CoCalc platform and requesting that software be installed.**
