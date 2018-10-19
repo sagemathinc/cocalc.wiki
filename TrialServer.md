@@ -4,7 +4,7 @@
 
 **HOWEVER, WE WILL NEVER CHARGE YOU, EXCEPT AFTER YOU EXPLICITLY PURCHASE A SUBSCRIPTION OR COURSE PACKAGE.** 
 
-To remove the warning message from the top of your project, at least one person must upgrade the project to run on members-only hosting and have network access. A \$14/month standard subscription can be used to upgrade two projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space.
+To remove the warning message from the top of your project, at least one person must upgrade the project to run on members-only hosting and have network access. A \$14/month standard subscription can be used to [upgrade four projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space](https://cocalc.com/policies/pricing.html).
 
 Alternatively,  once you are a paying customer, you'll find a new checkbox in Account preferences that's lets you hide the warning banner for yourself when using a free trial project.
 ```
