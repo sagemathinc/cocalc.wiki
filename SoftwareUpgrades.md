@@ -1,5 +1,16 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-10-18
+
+- (new) Sage 8.4 (default still 8.3). Use `sage_select` to switch it, test it, and maybe give us feedback.
+- (new) PostgreSQL 11 (default still 10). It's in `/usr/lib/postgresql/11/bin/`. To use it, fix your path, e.g. via `path-remove "/usr/lib/postgresql/10/bin"; path-append "/usr/lib/postgresql/11/bin"` in your `~/.bashrc`.
+- (upd) overall Linux software update. notable:
+  * git (1:2.17.1-1ubuntu0.3)
+  * texlive-binaries (2017.20170613.44572-8ubuntu0.1)
+- (new) xpra/websockify
+- (new) couple of X11 related software, like LyX, PSPP, Gimp, LibreOffice, ...
+- (fix) relaxing policies for ImageMagick to be able to run `convert` on PDF files.
+
 ## 2018-10-06
 
 - (upd/enh) Julia 1.0.1 and associated [Julia Jupyter kernel](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/julia-1.ipynb?viewer=share)
