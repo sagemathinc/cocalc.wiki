@@ -8,7 +8,7 @@ This page contains notes about new software upgrades for the "default" environme
   * git (1:2.17.1-1ubuntu0.3)
   * texlive-binaries (2017.20170613.44572-8ubuntu0.1)
 - (new) xpra/websockify
-- (new) couple of X11 related software, like LyX, PSPP, Gimp, LibreOffice, ...
+- (new) couple of [X11 related software](x11-help), like PSPP, Gimp, LibreOffice, ...
 - (fix) relaxing policies for ImageMagick to be able to run `convert` on PDF files.
 
 ## 2018-10-06
