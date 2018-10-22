@@ -19,10 +19,12 @@ See our [list of Jupyter related issues](https://github.com/sagemathinc/cocalc/i
 
 Multiple people simultaneously editing a notebook, with some using classical and some using the new mode, will NOT work!  Switching back and forth **will** cause problems (you may need to use TimeTravel to recover).  *Please avoid using classical notebook mode if you possibly can!*
 
-## Alternatives
+## Alternatives -- Plain Jupyter Server and JupyterLab Server
 
 You can also just easily run the full classical Jupyter notebook server from a project.  In your project's settings, click the link labeled "Plain Jupyter Server".
 
 <img src="https://user-images.githubusercontent.com/528072/35364630-cde5ded4-0135-11e8-8bdb-aba6675325f4.png" width="60%">
 
 Using this option has an advantage: it does not affect your `Jupyter classic` Editor setting, allowing you to keep CoCalc Jupyter notebook as the default for opening .ipynb files in the CoCalc main interface.
+
+You can also run a JupyterLab server by clicking on the "JupyterLab Server" link in your project.  
