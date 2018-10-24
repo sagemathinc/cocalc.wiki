@@ -36,3 +36,5 @@
 | `google-chrome`     |  Web-browser                          | ?           |
 | `thunderbird`   | Email client                               | OK          |
 | `xedit`        | Old graphical text editor in X               | OK           |
+| `xournal`   | draw notes or annotate a PDF                    | OK        |
+| `okular`    | PDF reader and annotator (Tools → Review)       | OK         |
