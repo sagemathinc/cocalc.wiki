@@ -148,12 +148,12 @@ You can click the home icon to jump into the home directory.
 
 If you're working on a main LaTeX document that has included tex files, you may want to turn off compilation of the individual subfiles. Here are some steps you can take:
 
-* By default, building latex documents on saving is disabled. You can disable it by in your account -> editor settings.
+* By default, building latex documents on saving is enabled. You can disable it by in your `Account` → `Preferences` → `Editor settings` → [uncheck this:] `Build on save: build LaTex file whenever it is saved to disk`.
 
 * You can also disable the build process by opening the "Build" dialog and entering `echo` in the line where the command is. That just does nothing when it tries to build.
 
 * If you like, you could also structure your latex in such a way that subdocuments also build via the [CTAN subfiles](https://ctan.org/pkg/subfiles) package.
-You can find an example in the CoCalc Library. In a project, click on "+ new", and in the middle you will find the Library. Look under "LaTeX templates" > "Multiple source files in CoCalc".
+You can find an example in the CoCalc Library. In a project, click on "+ new", and in the middle you will find the Library. Look under "LaTeX templates" → "Multiple source files in CoCalc".
 
 In general, multifile LaTeX editing is on our radar, but we haven't got to that yet: [CoCalc issue #904](https://github.com/sagemathinc/cocalc/issues/904).
 
