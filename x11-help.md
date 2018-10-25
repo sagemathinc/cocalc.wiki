@@ -40,3 +40,4 @@
 | `okular`    | PDF reader and annotator (Tools → Review)       | OK         |
 | [`avogadro`](https://avogadro.cc/)  | Advanced molecule editor and visualizer       | OK         |
 | [`OpenModelica`](https://www.openmodelica.org/) | modeling and simulation environment, wtart via `OMEdit` & co. | OK     |
+| `tuxpaint` | pain program                                          | OK                |
