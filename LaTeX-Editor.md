@@ -148,7 +148,7 @@ You can click the home icon to jump into the home directory.
 
 If you're working on a main LaTeX document that has included tex files, you may want to turn off compilation of the individual subfiles. Here are some steps you can take:
 
-* By default, building latex documents on saving is enabled. You can disable it in your `Account` → `Preferences` → `Editor settings` by removing the check mark for `Build on save: build LaTex file whenever it is saved to disk`.
+* By default, building latex documents on saving is enabled. You can disable it under `Account` → `Preferences` → `Editor settings` by removing the check mark for `Build on save: build LaTex file whenever it is saved to disk`.
 
 * You can also disable the build process by opening the "Build" dialog and entering `echo` in the line where the command is. That just does nothing when it tries to build.
 
