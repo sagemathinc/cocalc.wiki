@@ -143,3 +143,15 @@ Afterwards, you might have to run run `texhash ~/texmf` in a terminal or the lit
 Note: the `~` stands for the `HOME` directory, which is the root directory you see in the "Files"-listing.
 You can click the home icon to jump into the home directory.
 `texmf` is a subdirectory right there.
+
+### Is there a way to turn off automatic build and PDF preview while I'm working on sub documents?
+
+If you're working on a main LaTeX document that has included tex files, you may want to turn off compilation of the individual subfiles. Here are some steps you can take:
+
+* Click the `x` in the upper right of the preview window to close it (etc. for the other panes). Then the PDF preview won't be loaded. (If you close all frames, then it restores all of them to the defaults, by the way.)
+
+* In Account Preferences, uncheck "Build on save: build LaTex file whenever it is saved to disk". Then LaTeX is only run when you explicitly click the build button, not on file save.
+
+* Alternatively, in the Build and control panel (this is a frame that is in the lower right by default) you can completely customize the build command -- in particular, make ti so it builds the right file instead.
+
+We plan to multi-file support for the CoCalc LaTeX editor.
