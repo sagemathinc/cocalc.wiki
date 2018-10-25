@@ -152,8 +152,8 @@ If you're working on a main LaTeX document that has included tex files, you may 
 
 * You can also disable the build process by opening the "Build" dialog and entering `echo` in the line where the command is. That just does nothing when it tries to build.
 
-If you like, you could also structure your latex in such a way that subdocuments also build via the [CTAN subfiles](https://ctan.org/pkg/subfiles) package.
+* If you like, you could also structure your latex in such a way that subdocuments also build via the [CTAN subfiles](https://ctan.org/pkg/subfiles) package.
 You can find an example in the CoCalc Library. In a project, click on "+ new", and in the middle you will find the Library. Look under "LaTeX templates" > "Multiple source files in CoCalc".
 
-In general, multifile latex editing is on our radar, but we haven't go to that yet: [CoCalc issue #904](https://github.com/sagemathinc/cocalc/issues/904).
+In general, multifile LaTeX editing is on our radar, but we haven't got to that yet: [CoCalc issue #904](https://github.com/sagemathinc/cocalc/issues/904).
 
