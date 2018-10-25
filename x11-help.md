@@ -41,3 +41,4 @@
 | [`avogadro`](https://avogadro.cc/)  | Advanced molecule editor and visualizer       | OK         |
 | [`OpenModelica`](https://www.openmodelica.org/) | modeling and simulation environment, wtart via `OMEdit` & co. | OK     |
 | `tuxpaint` | pain program                                          | OK                |
+| [`kexi-3.1`](http://www.kexi-project.org/) | "Microsoft Access of Linux"             | OK       |
