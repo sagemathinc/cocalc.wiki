@@ -148,10 +148,12 @@ You can click the home icon to jump into the home directory.
 
 If you're working on a main LaTeX document that has included tex files, you may want to turn off compilation of the individual subfiles. Here are some steps you can take:
 
-* Click the `x` in the upper right of the preview window to close it (etc. for the other panes). Then the PDF preview won't be loaded. (If you close all frames, then it restores all of them to the defaults, by the way.)
+* By default, building latex documents on saving is disabled. You can disable it by in your account -> editor settings.
 
-* In Account Preferences, uncheck "Build on save: build LaTex file whenever it is saved to disk". Then LaTeX is only run when you explicitly click the build button, not on file save.
+* You can also disable the build process by opening the "Build" dialog and entering `echo` in the line where the command is. That just does nothing when it tries to build.
 
-* Alternatively, in the Build and control panel (this is a frame that is in the lower right by default) you can completely customize the build command -- in particular, make ti so it builds the right file instead.
+If you like, you could also structure your latex in such a way that subdocuments also build via the [CTAN subfiles](https://ctan.org/pkg/subfiles) package.
+You can find an example in the CoCalc Library. In a project, click on "+ new", and in the middle you will find the Library. Look under "LaTeX templates" > "Multiple source files in CoCalc".
 
-We plan to multi-file support for the CoCalc LaTeX editor.
+In general, multifile latex editing is on our radar, but we haven't go to that yet: [CoCalc issue #904](https://github.com/sagemathinc/cocalc/issues/904).
+
