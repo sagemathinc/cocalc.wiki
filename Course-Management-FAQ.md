@@ -39,6 +39,10 @@ See [CourseCopy](CourseCopy).
 
 See [Replacing a File That Was Already Assigned](Replacing-a-File-That-Was-Already-Assigned).
 
+## When a student drops a course, what is the best procedure for removing them from the course?
+
+See [Deleting a Student From a Course](Deleting a Student From a Course).
+
 ## How do I remove a collaborator from student projects in a course I'm managing with CoCalc?
 
 See [Removing Collaborator from Student Projects](Removing-Collaborator-from-Student-Projects)
