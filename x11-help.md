@@ -10,7 +10,7 @@
 | `texstudio`       |                                             | FAIL        |
 | `texmaker`        |                                             | ?           |
 | `gimp`        |                                             | ?           |        
-| `libreoffice`        |                                             | ?           |
+| `libreoffice`        | start directly `localc`, `lowriter`, `loimpress`, `lobase`, ...   | OK           |
 | `scribus`        |                                             | ?           |
 | `inkscape`        |                                             | ?           |
 | `wxmaxima`        |  Computer algebra system Maxima        | ?           |
