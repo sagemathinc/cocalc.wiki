@@ -1,5 +1,16 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-10-27
+
+- (upd) SageMath 8.4 as the new default Sage version.
+  * Run `sage_select` in a terminal to change the default in a project.
+  * known issue: `libhomfly` not available, because it doesn't compile
+* (upd) SageMath development version 8.5.beta0
+- (new) [Tellurium](http://tellurium.analogmachine.org/) in Python 2 and 3. [example worksheet](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/tellurium.ipynb?viewer=share)
+- (new) X11 releated: [nteract.io](https://nteract.io/), [atom editor](https://atom.io/) (to e.g. be able to install [juno for julia](http://junolab.org/) in your project), [Avogadro](https://avogadro.cc/), etc.
+- (py2/py3) [monty library](http://guide.materialsvirtuallab.org/monty/) and [pivottablejs](https://pypi.org/project/pivottablejs/)
+
+
 ## 2018-10-18
 
 - (new) Sage 8.4 (default still 8.3). Use `sage_select` to switch it, test it, and maybe give us feedback.
