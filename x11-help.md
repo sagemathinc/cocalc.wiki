@@ -28,6 +28,8 @@
 | `libreoffice`                                   | office suite consisting of                                   | office   | OK      |
 |                                                 | `localc`, `lowriter`, `loimpress`, `lobase`, ...             |          |         |
 | `lyx`                                           |                                                              |          | ?       |
+| `nteract`                                        | Jupyter Notebook compatible UI                    | compute      | OK      |
+
 | `okular`                                        | PDF reader and annotator (Tools → Review)                    | pdf      | OK      |
 | `pinta`                                         | simple paint app for images                                  | paint    | OK      |
 | `psppire`                                       | PSPP is an open-source version of SPSS                       | stats    | ?       |
