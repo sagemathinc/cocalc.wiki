@@ -25,6 +25,7 @@
 | `jedit`                                         |                                                              | edit     | ?       |
 | [`kexi-3.1`](http://www.kexi-project.org/)      | "Microsoft Access for Linux"                                 | db       | OK      |
 | `kile`                                          |                                                              | latex    | ?       |
+| [`latexdraw`](http://latexdraw.sourceforge.net/) | Draw PSTricks, etc.  | latex | flickers |
 | `libreoffice`                                   | office suite consisting of                                   | office   | OK      |
 |                                                 | `localc`, `lowriter`, `loimpress`, `lobase`, ...             |          |         |
 | `lyx`                                           |                                                              |          | ?       |
