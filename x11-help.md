@@ -4,47 +4,49 @@
 
 ## Applications
 
-| Name                                            | Description                                                  | Category | Status  |
-| ----------------------------------------------- | ------------------------------------------------------------ | -------- | ------- |
-| `auctex`                                        |                                                              | latex    | ?       |
-| [`avogadro`](https://avogadro.cc/)              | Advanced molecule editor and visualizer                      | chem     | OK      |
-| [`code`](https://code.visualstudio.com/)        | Visual Studio code                                           | code     | OK      |
-| `google-chrome`                                 | Chrome Web-browser                                           | web      | Crashes |
-| `dia`                                           |                                                              | graphics | ?       |
-| [`OpenModelica`](https://www.openmodelica.org/) | Modeling and simulation environment. Command: `OMEdit` & co. | physics  | OK      |
-| `firefox`                                       | Web-browser                                                  | web      | Crashes |
-| `gchempaint`                                    |                                                              | chem     | ?       |
-| `gedit`                                         |                                                              | edit     | ?       |
-| `gitk`                                          | Explore Git repository (in current directory)                | git      | OK      |
-| `gitg`                                          |                                                              | git      | ?       |
-| `gimp`                                          |                                                              | paint    | ?       |
-| `gnumeric`                                      | Spreadsheet calculations and statistics                      | stats    | OK      |
-| `gvim`                                          |                                                              | edit     | ?       |
-| `idle`                                          | Minimalistic Python IDE                                      | code     | ?       |
-| `inkscape`                                      |                                                              | graphics | ?       |
-| `jedit`                                         |                                                              | edit     | ?       |
-| [`kexi-3.1`](http://www.kexi-project.org/)      | "Microsoft Access for Linux"                                 | db       | OK      |
-| `kile`                                          |                                                              | latex    | ?       |
-| [`latexdraw`](http://latexdraw.sourceforge.net/) | Draw PSTricks, etc.  | latex | flickers |
-| `libreoffice`                                   | office suite consisting of                                   | office   | OK      |
-|                                                 | `localc`, `lowriter`, `loimpress`, `lobase`, ...             |          |         |
-| `lyx`                                           |                                                              |          | ?       |
-| `nteract`                                        | Jupyter Notebook compatible UI                    | calc      | OK      |
-| `okular`                                        | PDF reader and annotator (Tools → Review)                    | pdf      | OK      |
-| `pinta`                                         | simple paint app for images                                  | paint    | OK      |
-| `psppire`                                       | PSPP is an open-source version of SPSS                       | stats    | ?       |
-| [RCommander](https://www.rcommander.com/)       | in R: `require(Rcmdr)`                                       | stats    | OK      |
-| `scribus`                                       |                                                              | office   | ?       |
-| `spyder3`                                       |                                                              | math     | FAIL    |
-| `texmaker`                                      |                                                              | latex    | ?       |
-| `texstudio`                                     |                                                              | latex    | FAIL    |
-| `thunderbird`                                   | Email client                                                 |          | OK      |
-| `tikzit`                                        |                                                              | graphics | ?       |
-| `tuxpaint`                                      | Children's paint program                                     | paint    | OK      |
-| `wxmaxima`                                      | Computer algebra system Maxima                               | math     | ?       |
-| `xedit`                                         | Old graphical text editor in X                               | edit     | OK      |
-| `xournal`                                       | draw notes or annotate a PDF                                 | pdf      | OK      |
-| `xpaint`                                        | Old pain program                                             | paint    | OK      |
+| Name                                             | Description                                                  | Category | Status   |
+| ------------------------------------------------ | ------------------------------------------------------------ | -------- | -------- |
+| `auctex`                                         |                                                              | latex    | ?        |
+| [`avogadro`](https://avogadro.cc/)               | Advanced molecule editor and visualizer                      | chem     | OK       |
+| [`code`](https://code.visualstudio.com/)         | Visual Studio code                                           | code     | OK       |
+| `google-chrome`                                  | Chrome Web-browser                                           | web      | Crashes  |
+| `dia`                                            | Drawing graphics                                             | graphics | ?        |
+| [`OpenModelica`](https://www.openmodelica.org/)  | Modeling and simulation environment. Command: `OMEdit` & co. | physics  | OK       |
+| `firefox`                                        | Web-browser                                                  | web      | Crashes  |
+| `gchempaint`                                     | Draw chemical formulas (no single-window mode, though)       | chem     | ?        |
+| `gedit`                                          |                                                              | edit     | ?        |
+| `gitk`                                           | Explore Git repository (in current directory)                | git      | OK       |
+| `gitg`                                           |                                                              | git      | ?        |
+| `gimp`                                           | Draw and edit images. Select single window mode:             | paint    | OK       |
+|                                                  | Main window → open "Window" menu → enable single-window      |          |
+| `gnumeric`                                       | Spreadsheet calculations and statistics                      | stats    | OK       |
+| `gvim`                                           | Graphical version of the famous VIM editor                   | edit     | ?        |
+| `idle`                                           | Minimalistic Python IDE                                      | code     | ?        |
+| `inkscape`                                       |                                                              | graphics | ?        |
+| `jedit`                                          |                                                              | edit     | ?        |
+| [`kexi-3.1`](http://www.kexi-project.org/)       | "Microsoft Access for Linux"                                 | db       | OK       |
+| `kile`                                           | LaTeX editor, but maybe try `texmaker` instead ...           | latex    | ?        |
+| [`latexdraw`](http://latexdraw.sourceforge.net/) | Draw PSTricks, etc.                                          | latex    | flickers |
+| `libreoffice`                                    | Office suite consisting of                                   | office   | OK       |
+|                                                  | `localc`, `lowriter`, `loimpress`, `lobase`, ...             |          |          |
+| `lyx`                                            | LaTeX editor                                                 | latex    | ?        |
+| `meld`                                           | Visual "diff" of text files                                  | code     | OK       |
+| `nteract`                                        | Jupyter Notebook compatible UI                               | calc     | OK       |
+| `okular`                                         | PDF reader and annotator (Tools → Review)                    | pdf      | OK       |
+| `pinta`                                          | simple paint app for images                                  | paint    | OK       |
+| `psppire`                                        | PSPP is an open-source version of SPSS                       | stats    | ?        |
+| [RCommander](https://www.rcommander.com/)        | in R: `require(Rcmdr)`                                       | stats    | OK       |
+| `scribus`                                        |                                                              | office   | ?        |
+| `spyder3`                                        |                                                              | math     | FAIL     |
+| [`texmaker`](http://www.xm1math.net/texmaker/)   | "Powerful, easy to use and elegant" LaTeX editor             | latex    | ?        |
+| `texstudio`                                      |                                                              | latex    | FAIL     |
+| `thunderbird`                                    | Email client                                                 | office   | OK       |
+| `tikzit`                                         |                                                              | graphics | ?        |
+| `tuxpaint`                                       | Children's paint program                                     | paint    | OK       |
+| `wxmaxima`                                       | Computer algebra system Maxima                               | math     | ?        |
+| `xedit`                                          | Old graphical text editor in X                               | edit     | OK       |
+| `xournal`                                        | draw notes or annotate a PDF                                 | pdf      | OK       |
+| `xpaint`                                         | Old pain program                                             | paint    | OK       |
 
 ## Categories
 
