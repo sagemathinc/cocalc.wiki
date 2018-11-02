@@ -9,7 +9,7 @@
 | `auctex`                                         |                                                              | latex    | ?        |
 | [`avogadro`](https://avogadro.cc/)               | Advanced molecule editor and visualizer                      | chem     | OK       |
 | [`code`](https://code.visualstudio.com/)         | Visual Studio code                                           | code     | OK       |
-| `google-chrome`                                  | Chrome Web-browser                                           | web      | Crashes  |
+| `google-chrome`                                  | Chrome Web-browser                                           | web      | Crashes with multiple tabs due to Docker security requirements  |
 | `dia`                                            | Drawing graphics                                             | graphics | ?        |
 | [`OpenModelica`](https://www.openmodelica.org/)  | Modeling and simulation environment. Command: `OMEdit` & co. | physics  | OK       |
 | `firefox`                                        | Web-browser                                                  | web      | Crashes  |
