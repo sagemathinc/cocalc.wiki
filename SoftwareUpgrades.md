@@ -1,4 +1,24 @@
 This page contains notes about new software upgrades for the "default" environment.
+## 2018-11-03
+
+- (py2/py3 updates): Bokeh 1.0, Sphinx 1.8.1, Plotly 3.3.0, tensorflow 1.11 (py3 only), Pip 18.1
+- (Sage/upd) Sage Development version updated to `8.5.beta2`
+- (py3/new)
+  - [Tensorflow Probability](https://www.tensorflow.org/probability/) Lib, especially for
+    [edward2](https://github.com/tensorflow/probability/tree/master/tensorflow_probability/python/edward2#edward2)
+    (formerly [edward](http://edwardlib.org/))
+  - [sklearn-porter](https://github.com/nok/sklearn-porter#sklearn-porter): Transpile trained scikit-learn estimators to C, Java, JavaScript and others.
+- (x11) xdotool, xclip, xvfb update
+- (linux/upd) broad Linux update, in particular rustc 1.28, cargo 0.29, bazel 0.19, ...
+- (node.js/upd) noteworthy are typescript 3.1.4, coffeescript 2.3.2, prettier 1.14.3, reveal-md 2.3.0 and tldr 3.2.5
+- (R/upd) updating some packages like dplyr, knitr, data.table, plotly, etc.
+- (R/new) [export](https://cran.r-project.org/web/packages/export/index.html) package
+- (R/new) installing "swirl" courses globally for R. Create an "X11 Desktop" file, run `R`, and then start it:
+   ```
+   > require(swirl)
+   > swirl_options(swirl_data_dir = "/home/user/swirl")
+   > swirl()
+   ```
 
 ## 2018-10-27
 
