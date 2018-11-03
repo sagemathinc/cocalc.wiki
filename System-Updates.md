@@ -7,7 +7,7 @@ This page is for announcements about major updates and enhancements to the CoCal
 
 ## Previous Updates
 
-- [Ubuntu 18.04 project image upgrade](Ubuntu-18.04-project-image-upgrade)
+- [Ubuntu 18.04 project image upgrade](Ubuntu-18.04-project-image-upgrade) September 2018
 
 - [Maintenance update with downtime](Maintenance-2018) Summer 2018
 
