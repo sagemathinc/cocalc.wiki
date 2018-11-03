@@ -25,9 +25,9 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 * R
      * [I would like to install new R packages.](#rpack)
-     * [I would like to process an R Markdown (.Rmd) document](#Rmd)
-     * [I would like to use R in a CoCalc worksheet](#useR)
-     * [I would like to override the default width and height for R svg figures in a CoCalc worksheet](#setRwh)
+     * [I would like to process an R Markdown (.Rmd) document](#rmd)
+     * [I would like to use R in a CoCalc worksheet](#use_r)
+     * [I would like to override the default width and height for R svg figures in a CoCalc worksheet](#setrwh)
 
 * Anaconda
      * [How do I install some software into my own Anaconda environment in CoCalc?](#anaconda-sage)
@@ -265,7 +265,7 @@ The above will install R packages for use with CoCalc worksheets (`%r` mode) and
 
 Note that you must also upgrade your project to have network access (requires a subscription).
 
-### <a name="Rmd" /> Question: I would like to process an R Markdown (.Rmd) document.
+### <a name="rmd" /> Question: I would like to process an R Markdown (.Rmd) document.
 
 Suppose you have folder "RMD" under your home directory in CoCalc containing file "myproject.Rmd", and you would like to create a .pdf or .html file from the R markdown.
 
@@ -288,7 +288,7 @@ pandoc myproject.md -V geometry:margin=0.75in -o myproject.pdf
 For .html output, change the file extension at the end of the last line from `.pdf` to `.html`.
 View or download the generated .md and .pdf or .html files from the CoCalc file browser.
 
-### <a name="useR" /> Question: I would like to use R in a CoCalc worksheet.
+### <a name="use_r" /> Question: I would like to use R in a CoCalc worksheet.
 
 [Video](http://youtu.be/2LaCUrXkb-0)
 
@@ -298,7 +298,7 @@ View or download the generated .md and .pdf or .html files from the CoCalc file 
 
 3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`.
 
-### <a name="setRwh" /> Question: I would like to override the default width and height for R svg figures in a CoCalc worksheet.
+### <a name="setrwh" /> Question: I would like to override the default width and height for R svg figures in a CoCalc worksheet.
 
 To set width to 10 inches and height to 4 inches, use the sage command:
 ```
