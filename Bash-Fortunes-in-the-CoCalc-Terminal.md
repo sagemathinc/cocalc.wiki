@@ -59,7 +59,7 @@ The first and third of the previous commands should print output similar (though
 # Installation 
 
 
-##Configuring the .bashrc File
+## Configuring the .bashrc File
 
 If we desire to have a friendly bit of "mathy" wisdom printed out each time we open a bash terminal, either on the CoCalc or on our local box, we can append a `fortune` line to the end of the configuration file `~/.bashrc`: 
      
