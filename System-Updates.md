@@ -4,7 +4,7 @@ This page is for announcements about major updates and enhancements to the CoCal
 
 ## Scheduled
 
-- currently none
+- Ubuntu 20.04, Summer 2020
 
 ## Previous Updates
 
