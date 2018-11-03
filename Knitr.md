@@ -4,7 +4,7 @@ Besides Jupyter Notebooks and running R in a Linux Terminal, CoCalc offers suppo
 
 Getting started
 
-* Create a file with the ending `.Rnw`, preferably in a [subdirectory](directories).
+* Create a file with the ending `.Rnw` or `.Rtex`, preferably in a [subdirectory](directories).
 
 Features
 
