@@ -24,7 +24,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
      * [I would like to run plotly in a Jupyter notebook](#jupyter-plotly)
 
 * R
-     * [I would like to install new R packages.](#Rpack)
+     * [I would like to install new R packages.](#rpack)
      * [I would like to process an R Markdown (.Rmd) document](#Rmd)
      * [I would like to use R in a CoCalc worksheet](#useR)
      * [I would like to override the default width and height for R svg figures in a CoCalc worksheet](#setRwh)
@@ -248,7 +248,7 @@ You need to run [Plotly](https://plot.ly/) plots in CoCalc under the **Plain Jup
 
 Another option is to use the Plotly [Dash framework](https://plot.ly/products/dash/): here is a [working example running Dash from a CoCalc terminal](https://share.cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/DASH/dash-demo.py?viewer=share).
 
-### <a name="Rpack" /> Question: I would like to install new R packages.
+### <a name="rpack" /> Question: I would like to install new R packages.
 
 Open a terminal windows and type
 ```
