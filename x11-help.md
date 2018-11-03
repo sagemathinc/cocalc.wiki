@@ -19,6 +19,8 @@
 | `gitg`                                           |                                                              | git      | ?        |
 | `gimp`                                           | Draw and edit images. Select single window mode:             | paint    | OK       |
 |                                                  | Main window → open "Window" menu → enable single-window      |          |
+| `gnome-calculator`                               | Classical calculator                      | calc    | OK       |
+
 | `gnumeric`                                       | Spreadsheet calculations and statistics                      | stats    | OK       |
 | `gvim`                                           | Graphical version of the famous VIM editor                   | edit     | ?        |
 | `idle`                                           | Minimalistic Python IDE                                      | code     | ?        |
