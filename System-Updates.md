@@ -4,6 +4,7 @@ This page is for announcements about major updates and enhancements to the CoCal
 
 ## Scheduled
 
+- currently none
 
 ## Previous Updates
 
