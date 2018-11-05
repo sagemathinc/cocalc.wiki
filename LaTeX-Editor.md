@@ -157,3 +157,10 @@ You can find an example in the CoCalc Library. In a project, click on `+ New`, a
 
 In general, multifile LaTeX editing is on our radar, but we haven't got to that yet: [CoCalc issue #904](https://github.com/sagemathinc/cocalc/issues/904).
 
+### I was working on a tex file and now I get a fatal error that a pdf cannot be built. How can I find the problem?
+
+* Use `TimeTravel` to go back to a working version. In the TimeTravel view, you can use `Changes` to see exactly what changed between revisions.
+
+* Another tip is to click the format button, since sometimes formatting properly can give you a good sense of what you might have messed up.
+
+* If you need more detailed help, open the .tex file and make a support request by clicking the `Help` button there.
