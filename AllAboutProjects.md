@@ -383,7 +383,7 @@ will tell you how long the process will run "in the background." There is an idl
 for each project, and it will be completely stopped (the technical term in UNIX is
 "killed") if you don't actively edit a file for that amount of time.
 
-The default for free projects is 1 hour. You can increase this to 24 hours for only
+The default for free projects is 1/2 hour. You can increase this to 24 hours for only
 $14 per month. This means that if you use your project a little bit once per day, then it
 will *never* timeout.
 
