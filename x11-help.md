@@ -12,8 +12,6 @@ Support:
 In your project, create an `X11 Desktop` file – with the ending `*.x11` – or use the corresponding button in `+ New`.
 You should see a split frame editor with a terminal on one side, and tabs for X11 windows on the other side.
 
-Note: In case of opening or closing new windows, or if your current window is no longer responsive, check all the tabs for open dialogs or other notifications.
-
 ## Applications
 
 | Name                                                                  | Description                                                  | Category | Status                                      |
