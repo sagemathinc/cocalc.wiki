@@ -57,7 +57,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | `spyder3`                                                             |                                                              | math     | FAIL                                        |
 | `texmacs`                                                             |                                                              | LaTeX editor     | OK                                        |
 | [`texmaker`](http://www.xm1math.net/texmaker/)                        | "Powerful, easy to use and elegant" LaTeX editor             | latex    | ?                                           |
-| `texstudio`                                                           |                                                              | latex    | FAIL                                        |
+| `texstudio`                                                           |                                                              | latex    | OK                                        |
 | `thunderbird`                                                         | Email client                                                 | office   | OK                                          |
 | `tikzit`                                                              |                                                              | graphics | ?                                           |
 | `tuxpaint`                                                            | Children's paint program                                     | paint    | OK                                          |
