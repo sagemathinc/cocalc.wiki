@@ -45,7 +45,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | [`latexdraw`](http://latexdraw.sourceforge.net/)                      | Draw PSTricks, etc.                                          | latex    | flickers                                    |
 | `libreoffice`                                                         | Office suite consisting of                                   | office   | OK                                          |
 |                                                                       | `localc`, `lowriter`, `loimpress`, `lobase`, ...             |          |                                             |
-| `lyx`                                                                 | LaTeX editor                                                 | latex    | ?                                           |
+| `lyx`                                                                 | LaTeX editor                                                 | latex    | OK                                           |
 | `meld`                                                                | Visual "diff" of text files                                  | code     | OK                                          |
 | `nteract`                                                             | Jupyter Notebook compatible UI                               | calc     | OK                                          |
 | `okular`                                                              | PDF reader and annotator (Tools → Review)                    | pdf      | OK                                          |
@@ -55,6 +55,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | `scribus`                                                             |                                                              | office   | ?                                           |
 | [Snappy in Sage](https://www.math.uic.edu/t3m/SnapPy/installing.html) | `sage -python -m snappy.app`                                 | math     | Arrow keys                                  |
 | `spyder3`                                                             |                                                              | math     | FAIL                                        |
+| `texmacs`                                                             |                                                              | LaTeX editor     | OK                                        |
 | [`texmaker`](http://www.xm1math.net/texmaker/)                        | "Powerful, easy to use and elegant" LaTeX editor             | latex    | ?                                           |
 | `texstudio`                                                           |                                                              | latex    | FAIL                                        |
 | `thunderbird`                                                         | Email client                                                 | office   | OK                                          |
