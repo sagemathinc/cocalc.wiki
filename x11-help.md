@@ -35,7 +35,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 |                                                                       | Main window → open "Window" menu → enable single-window      |          |                                             |
 | `gnome-calculator`                                                    | Classical calculator                                         | math     | OK                                          |
 | `gnumeric`                                                            | Spreadsheet calculations and statistics                      | stats    | OK                                          |
-| `gvim`                                                                | Graphical version of the famous VIM editor                   | edit     | ?                                           |
+| `gvim`                                                                | Graphical version of the famous VIM editor                   | edit     | OK                                           |
 | `idle`                                                                | Minimalistic Python IDE                                      | code     | ?                                           |
 | `inkscape`                                                            |                                                              | graphics | ?                                           |
 | `jedit`                                                               |                                                              | edit     | ?                                           |
