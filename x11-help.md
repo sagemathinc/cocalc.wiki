@@ -1,6 +1,4 @@
-# Running X11 Apps in CoCalc
-
-This is still a bit experimental, but you can use it right now.
+# Running Graphical Linux X11 Applications in CoCalc
 
 Support: 
  - **Desktop (works well):**
