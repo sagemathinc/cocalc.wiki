@@ -61,7 +61,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | `thunderbird`                                                         | Email client                                                 | office   | OK                                          |
 | `tikzit`                                                              |                                                              | graphics | ?                                           |
 | `tuxpaint`                                                            | Children's paint program                                     | paint    | OK                                          |
-| `wxmaxima`                                                            | Computer algebra system Maxima                               | math     | ?                                           |
+| `wxmaxima`                                                            | Computer algebra system Maxima                               | math     | OK                                           |
 | `xedit`                                                               | Old graphical text editor in X                               | edit     | OK                                          |
 | `xournal`                                                             | draw notes or annotate a PDF                                 | pdf      | OK                                          |
 | `xpaint`                                                              | Old paint program                                             | paint    | OK                                          |
