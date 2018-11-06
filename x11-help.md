@@ -52,6 +52,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | `pinta`                                                               | simple paint app for images                                  | paint    | OK                                          |
 | `psppire`                                                             | PSPP is an open-source version of SPSS                       | stats    | ?                                           |
 | [RCommander](https://www.rcommander.com/)                             | in R: `require(Rcmdr)`                                       | stats    | OK                                          |
+| [RStudio](https://www.rstudio.com/)                             |     Open source R IDE (helps to set Tools -> Global Options -> Appearance  --> Zoom --> 200% on Retina                                 | stats    | OK                                          |
 | `scribus`                                                             |                                                              | office   | ?                                           |
 | [Snappy in Sage](https://www.math.uic.edu/t3m/SnapPy/installing.html) | `sage -python -m snappy.app`                                 | math     | Arrow keys                                  |
 | `spyder3`                                                             |                                                              | math     | FAIL                                        |
