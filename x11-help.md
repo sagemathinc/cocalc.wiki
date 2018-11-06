@@ -62,7 +62,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | `wxmaxima`                                                            | Computer algebra system Maxima                               | math     | ?                                           |
 | `xedit`                                                               | Old graphical text editor in X                               | edit     | OK                                          |
 | `xournal`                                                             | draw notes or annotate a PDF                                 | pdf      | OK                                          |
-| `xpaint`                                                              | Old pain program                                             | paint    | OK                                          |
+| `xpaint`                                                              | Old paint program                                             | paint    | OK                                          |
 
 ## Categories
 
