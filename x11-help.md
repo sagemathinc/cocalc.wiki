@@ -1,5 +1,7 @@
 # Running Graphical Linux X11 Applications in CoCalc
 
+See [this blog post](http://blog.sagemath.com/cocalc/2018/11/05/x11.html) for some screenshots.
+
 Support: 
  - **Desktop (works well):**
     - Chrome version 66+ is fully supported
