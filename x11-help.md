@@ -25,10 +25,12 @@ Note: In case of opening or closing new windows, or if your current window is no
 | [`code`](https://code.visualstudio.com/)                              | Visual Studio code                                           | code     | OK                                          |
 | `google-chrome`                                                       | Chrome Web-browser                                           | web      | Crashes due to Docker security requirements |
 | `dia`                                                                 | Drawing graphics                                             | graphics | ?                                           |
+| `emacs`                                                               | Text editor, IDE, everything
+| edit     | OK                                           | 
 | [`OpenModelica`](https://www.openmodelica.org/)                       | Modeling and simulation environment. Command: `OMEdit` & co. | physics  | OK                                          |
+| `gvim`                                                                | Graphical version of the famous VIM editor                   | edit     | OK                                           |
 | `firefox`                                                             | Web-browser                                                  | web      | Crashes                                     |
 | `gchempaint`                                                          | Draw chemical formulas (no single-window mode, though)       | chem     | ?                                           |
-| `gedit`                                                               |                                                              | edit     | ?                                           |
 | `gitk`                                                                | Explore Git repository (in current directory)                | git      | OK                                          |
 | `gitg`                                                                |                                                              | git      | ?                                           |
 | `gimp`                                                                | Draw and edit images. Select single window mode:             | paint    | OK                                          |
