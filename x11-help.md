@@ -2,7 +2,12 @@
 
 See [this blog post](http://blog.sagemath.com/cocalc/2018/11/05/x11.html) for some screenshots.
 
-Support: 
+### Getting started
+
+In your project, create an `X11 Desktop` file – with the ending `*.x11` – or use the corresponding button in `+ New`.
+You should see a split frame editor with a terminal on one side, and tabs for X11 windows on the other side.
+
+### Support
  - **Desktop (works well):**
     - Chrome version 66+ is fully supported
     - Copy does not work on Firefox or Safari
@@ -10,9 +15,6 @@ Support:
     - Viewing the desktop should mostly work
     - Touch events barely work at all.
     - Even an external keyboard will NOT work on an iPad (keys will be stuck, etc.). 
-
-In your project, create an `X11 Desktop` file – with the ending `*.x11` – or use the corresponding button in `+ New`.
-You should see a split frame editor with a terminal on one side, and tabs for X11 windows on the other side.
 
 ## Applications
 
