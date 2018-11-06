@@ -21,6 +21,7 @@ You should see a split frame editor with a terminal on one side, and tabs for X1
 | `auctex`                                                              |                                                              | latex    | ?                                           |
 | [`avogadro`](https://avogadro.cc/)                                    | Advanced molecule editor and visualizer                      | chem     | OK                                          |
 | [`code`](https://code.visualstudio.com/)                              | Visual Studio code                                           | code     | OK                                          |
+| [`darktable`](https://www.darktable.org/) | photography workflow application and raw developer | paint | ? | 
 | `google-chrome`                                                       | Chrome Web-browser                                           | web      | Crashes due to Docker security requirements |
 | `dia`                                                                 | Drawing graphics                                             | graphics | ?                                           |
 | `emacs`                                                               | Text editor, IDE, everything | edit     | OK                                           | 
@@ -40,6 +41,7 @@ You should see a split frame editor with a terminal on one side, and tabs for X1
 | `jedit`                                                               |                                                              | edit     | ?                                           |
 | [`kexi-3.1`](http://www.kexi-project.org/)                            | "Microsoft Access for Linux"                                 | db       | OK                                          |
 | `kile`                                                                | LaTeX editor, but maybe try `texmaker` instead ...           | latex    | ?                                           |
+| [`krita`](https://krita.org/en/) | Painting tool designed for concept artists  | paint | ? |
 | [`latexdraw`](http://latexdraw.sourceforge.net/)                      | Draw PSTricks, etc.                                          | latex    | flickers                                    |
 | `libreoffice`                                                         | Office suite consisting of                                   | office   | OK                                          |
 |                                                                       | `localc`, `lowriter`, `loimpress`, `lobase`, ...             |          |                                             |
