@@ -25,8 +25,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | [`code`](https://code.visualstudio.com/)                              | Visual Studio code                                           | code     | OK                                          |
 | `google-chrome`                                                       | Chrome Web-browser                                           | web      | Crashes due to Docker security requirements |
 | `dia`                                                                 | Drawing graphics                                             | graphics | ?                                           |
-| `emacs`                                                               | Text editor, IDE, everything
-| edit     | OK                                           | 
+| `emacs`                                                               | Text editor, IDE, everything | edit     | OK                                           | 
 | [`OpenModelica`](https://www.openmodelica.org/)                       | Modeling and simulation environment. Command: `OMEdit` & co. | physics  | OK                                          |
 | `gvim`                                                                | Graphical version of the famous VIM editor                   | edit     | OK                                           |
 | `firefox`                                                             | Web-browser                                                  | web      | Crashes                                     |
@@ -39,7 +38,7 @@ Note: In case of opening or closing new windows, or if your current window is no
 | `gnumeric`                                                            | Spreadsheet calculations and statistics                      | stats    | OK                                          |
 | `gvim`                                                                | Graphical version of the famous VIM editor                   | edit     | OK                                           |
 | `idle`                                                                | Minimalistic Python IDE                                      | code     | ?                                           |
-| `inkscape`                                                            |                                                              | graphics | ?                                           |
+| `inkscape`                                                            |                                                              | graphics | OK                                           |
 | `jedit`                                                               |                                                              | edit     | ?                                           |
 | [`kexi-3.1`](http://www.kexi-project.org/)                            | "Microsoft Access for Linux"                                 | db       | OK                                          |
 | `kile`                                                                | LaTeX editor, but maybe try `texmaker` instead ...           | latex    | ?                                           |
