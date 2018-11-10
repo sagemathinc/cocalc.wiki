@@ -39,6 +39,7 @@ You should see a split frame editor with a terminal on one side, and tabs for X1
 |                                                                       | Main window → open "Window" menu → enable single-window                           |              |                                             |
 | `gnome-calculator`                                                    | Classical calculator                                                              | math         | OK                                          |
 | `gnumeric`                                                            | Spreadsheet calculations and statistics                                           | stats        | OK                                          |
+| [`gschem`](http://wiki.geda-project.org/geda:gschem_ug) | schematic capture program/tool part of gEDA | physics | OK  |
 | `gvim`                                                                | Graphical version of the famous VIM editor                                        | edit         | OK                                          |
 | `idle`                                                                | Minimalistic Python IDE                                                           | code         | ?                                           |
 | `inkscape`                                                            |                                                                                   | graphics     | OK                                          |
