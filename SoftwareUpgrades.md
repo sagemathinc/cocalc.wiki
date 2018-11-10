@@ -1,4 +1,19 @@
 This page contains notes about new software upgrades for the "default" environment.
+
+## 2018-11-10
+
+* (Linux/upd) [git-lfs](https://git-lfs.github.com/) 2.6.0
+* (X11/new)
+  * [krita](https://krita.org/en/)
+  * [darktable](https://www.darktable.org/)
+  * [blender](https://www.blender.org/)
+  * [pcb-gtk](http://pcb.geda-project.org/)
+  * [gschem](http://www.geda-project.org/)
+* (PY/upd) [dask](https://docs.dask.org/en/latest/) 0.20.1, [distributed](http://distributed.dask.org/en/latest/) 1.24.1
+* (Py+Sage/new) [Automatic Differentiation "ad"](https://pythonhosted.org/ad/) 1.3.2 → [Demo](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/ad.ipynb?viewer=share)
+* (R/new) [`hablar`](https://cran.r-project.org/web/packages/hablar/index.html)
+
+
 ## 2018-11-03
 
 - (py2/py3 updates): Bokeh 1.0, Sphinx 1.8.1, Plotly 3.3.0, tensorflow 1.11 (py3 only), Pip 18.1
