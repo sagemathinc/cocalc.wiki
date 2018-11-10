@@ -23,6 +23,7 @@ You should see a split frame editor with a terminal on one side, and tabs for X1
 | --------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------ | ------------------------------------------- |
 | `auctex`                                                              |                                                                                   | latex        | ?                                           |
 | [`avogadro`](https://avogadro.cc/)                                    | Advanced molecule editor and visualizer                                           | chem         | OK                                          |
+| [`blender`](https://www.blender.org/) | 3D graphics (to visualize wireframes) | graphics | OK |
 | [`code`](https://code.visualstudio.com/)                              | Visual Studio code                                                                | code         | OK                                          |
 | [`darktable`](https://www.darktable.org/)                             | photography workflow application and raw developer                                | paint        | OK                                          |
 | `google-chrome`                                                       | Chrome Web-browser                                                                | web          | Crashes due to Docker security requirements |
@@ -52,6 +53,7 @@ You should see a split frame editor with a terminal on one side, and tabs for X1
 | `meld`                                                                | Visual "diff" of text files                                                       | code         | OK                                          |
 | `nteract`                                                             | Jupyter Notebook compatible UI                                                    | calc         | OK                                          |
 | `okular`                                                              | PDF reader and annotator (Tools → Review)                                         | pdf          | OK                                          |
+| [`pcb-gtk`](http://pcb.geda-project.org/) | printed circuit board editor | physics | OK |
 | `pinta`                                                               | simple paint app for images                                                       | paint        | OK                                          |
 | `psppire`                                                             | PSPP is an open-source version of SPSS                                            | stats        | ?                                           |
 | [RCommander](https://www.rcommander.com/)                             | in R: `require(Rcmdr)`                                                            | stats        | OK                                          |
