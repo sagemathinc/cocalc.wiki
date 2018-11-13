@@ -1,5 +1,12 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-11-13
+
+- (Sage/upd) Sage Development updated to 8.5.beta3
+- (C/new) [MLV-2 library](http://www-igm.univ-mlv.fr/~boussica/mlv/api/French/html/index.html) and [test on CoCalc](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/mlv-2/?viewer=share/)
+- (Gap/upd) [GAP 4.10.0](https://mail.gap-system.org/pipermail/forum/2018/005826.html)
+
+
 ## 2018-11-10
 
 * (Linux/upd) [git-lfs](https://git-lfs.github.com/) 2.6.0
