@@ -33,6 +33,7 @@ Available kernels:
 
 2. Copy one of the above over that is closest to the kernel you want to create, e.g.,
 ```
+mkdir -p /home/user/.local/share/jupyter/kernels
 cp -arv /ext/jupyter/kernels/sage-8.1 /home/user/.local/share/jupyter/kernels/sage_custom
 ```
 
