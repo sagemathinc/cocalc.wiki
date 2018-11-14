@@ -17,6 +17,15 @@ You should see a split frame editor with a terminal on one side, and tabs for X1
   - Touch events barely work at all.
   - Even an external keyboard will NOT work on an iPad (keys will be stuck, etc.).
 
+## Keyboard Layout
+
+CoCalc will try (badly) to guess your keyboard layout based on your browser's default
+language settings.  This does NOT work well.  Instead, you should explicitly select your
+keyboard layout in Account preferences:
+```
+Account --> Preferences --> Account Settings --> Editor Settings --> Keyboard layout (for X11 Desktop).
+```
+
 ## Applications
 
 | Name                                                                  | Description                                                                       | Category     | Status                                      |
