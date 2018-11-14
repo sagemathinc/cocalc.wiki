@@ -26,7 +26,7 @@ keyboard layout in Account preferences:
 Account --> Preferences --> Account Settings --> Editor Settings --> Keyboard layout (for X11 Desktop).
 ```
 
-## Applications
+## Installed Applications
 
 | Name                                                                  | Description                                                                       | Category     | Status                                      |
 | --------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------ | ------------------------------------------- |
