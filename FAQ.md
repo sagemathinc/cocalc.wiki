@@ -17,6 +17,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [I created an account with the same email used to invite me to collaborate on a project. However, when I follow the link to open the project, I get the following message, "Showing only public files"](#invexp)
 * [Is it possible to nest cells in a CoCalc document (e.g., a sagews)?](#nestcells)
 * [Can I split the CoCalc browser tab to view two files, and not just two views of the same file?](#split-screen)
+* [How long can a project be idle before it is sent to long term storage?](#idle-archive)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -121,6 +122,10 @@ It's not. HOWEVER, it is at least possible to have several different sagews file
 ### <a name="split-screen"/> Can I split the CoCalc browser tab to view two files, and not just two views of the same file?
 
 This is not currently possible, except by opening two browser tabs. That said, we are working on adding this functionality, and it will be coming soon.
+
+### <a name="idle-archive"/> How long can a project be idle before it is sent to long term storage?
+
+The current setting is for idle projects to be archived after **31 days**. That number could change, as needed.
 
 ### <a name="no-answer"/> What if my question isn't answered above?
 
