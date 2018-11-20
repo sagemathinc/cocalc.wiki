@@ -2,6 +2,8 @@
 
 Welcome to the CoCalc documentation.   You can [search the entire help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
+* [The CoCalc User Manual](https://doc.cocalc.com/)
+
 * [Talks and Videos about CoCalc](TalksAndVideos)
 
 * [Troubleshooting Connectivity issues in CoCalc](Troubleshooting)
