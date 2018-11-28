@@ -1,5 +1,12 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-11-28
+
+- (Sage/upd) Sage Development updated to 8.5.beta5
+- (Linux/upd) noteworthy minor updates: vs code: 1.29.1, bazel: 0.19.2, idle: 3.6.7, python3: 3.6.7, postgresql: 11.1
+- (Py3/new) [NOAA SDK](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/noaa-sdk.ipynb?viewer=share)
+- (Py3/upd) yapf 0.25, tensorflow 1.12, tensorboard 1.12, tensorflow-probability 0.5, scikit-learn 0.20.1, numba 0.40.1, arctic 1.73 (also Py2)
+
 ## 2018-11-13
 
 - (Sage/upd) Sage Development updated to 8.5.beta3
