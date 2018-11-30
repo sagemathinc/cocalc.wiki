@@ -1,4 +1,4 @@
-Notes about running a small Dask/Distributed cluster in a single CoCalc project for prototyping and educational use.
+Notes about running a small [Dask/Distributed cluster](https://docs.dask.org/en/latest/) in your CoCalc project for prototyping and educational use.
 
 ## Start cluster
 
