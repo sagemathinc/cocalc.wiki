@@ -19,7 +19,7 @@ Notes about running a small [Dask/Distributed cluster](https://docs.dask.org/en/
 ## Connect with a client
 
 0. Create a Jupyter Notebook, e.g. `dask.ipynb`.
-1. Check if `dask` imports fine and set the temporary directory to be in your project's files (the `/tmp` directory is virtual and in memory)
+1. Check if `dask` imports fine and **set the temporary directory to be in your project's files** (the `/tmp` directory is virtual and in memory)
 
 ```
 import dask
