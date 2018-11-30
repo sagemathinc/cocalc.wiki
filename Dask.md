@@ -8,9 +8,9 @@ Notes about running a small [Dask/Distributed cluster](https://docs.dask.org/en/
 
        dask-scheduler
 
-3. Start three works in the other 3 panels
+3. Start three works in the other 3 panels, connecting to **localhost** (not the IP address, which is changing between project restarts!)
    
-       dask-worker tcp://192.168.62.218:8786 --nthreads 1 --nprocs 1 --memory-limit 256M
+       dask-worker tcp://localhost:8786 --nthreads 1 --nprocs 1 --memory-limit 256M
 
 **Tipp:** in each panel of the terminal, there is an icon with a "rocket". Click it to open up a startup initialization script of that very panel. Paste these commands right there, and the next time you start your project and open up that terminal (just keep that tab opened), these 4 commands will be run. That way, your little cluster is always spun up when you work in your project. If there is an issue, run `Ctrl-c` and then `Ctrl-d` to interrupt and exit the running instance. It will respan and run that init command again...
 
