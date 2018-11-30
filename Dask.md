@@ -14,7 +14,7 @@ Notes about running a small [Dask/Distributed cluster](https://docs.dask.org/en/
 
 **Tipp:** in each panel of the terminal, there is an icon with a "rocket". Click it to open up a startup initialization script of that very panel. Paste these commands right there, and the next time you start your project and open up that terminal (just keep that tab opened), these 4 commands will be run. That way, your little cluster is always spun up when you work in your project. If there is an issue, run `Ctrl-c` and then `Ctrl-d` to interrupt and exit the running instance. It will respan and run that init command again...
 
-**Note:** If you run into memory-limit issues, switch to running two clients with 500M memory limit. You can also get memory upgrades to be able to allocate more ... In the 4th panel you can start `htop` instead to keep an eye on all the running processes in your project.
+**Note:** If you run into memory-limit issues, switch to running two clients with 512M memory limit. You can also get memory upgrades to be able to allocate more ... In the 4th panel you can start `htop` instead to keep an eye on all the running processes in your project.
 
 ## Connect with a client
 
