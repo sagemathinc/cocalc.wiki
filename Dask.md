@@ -19,13 +19,16 @@ Notes about running a small [Dask/Distributed cluster](https://docs.dask.org/en/
 ## Connect with a client
 
 0. Create a Jupyter Notebook, e.g. `dask.ipynb`.
-1. Check if `dask` imports fine and **set the temporary directory to be in your project's files** (the `/tmp` directory is virtual and in memory)
+1. Check if `dask` imports fine and **set the temporary directory to be in your project's files** (the `/tmp` directory is virtual and in memory). The config below also enables [work stealing](http://distributed.dask.org/en/latest/work-stealing.html), because we're on the same node anyways ...
 
 ```
 import dask
 import dask.distributed
 import os
-dask.config.set({'temporary_directory': os.path.expanduser('~/tmp')})
+dask.config.set({
+    'temporary_directory': os.path.expanduser('~/tmp'),
+    'scheduler.work-stealing': True
+})
 ```
 
 2. Create you client, it should return a general status information (how many clients, memory, etc.)
