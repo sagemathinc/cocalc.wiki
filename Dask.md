@@ -23,9 +23,9 @@ Notes about running a small [Dask/Distributed cluster](https://docs.dask.org/en/
 
 ```
 import dask
+import dask.distributed
 import os
-with dask.config.set({'temporary_directory': os.path.expanduser('~/tmp')}):
-    pass
+dask.config.set({'temporary_directory': os.path.expanduser('~/tmp')})
 ```
 
 2. Create you client, it should return a general status information (how many clients, memory, etc.)
@@ -37,6 +37,12 @@ client
 ```
 
 If that worked, congratulations! You can start submitting tasks to your little cluster ...
+
+From here, you can also check the actual configuration:
+
+```
+dask.config.config
+```
 
 ## Dashboard
 
