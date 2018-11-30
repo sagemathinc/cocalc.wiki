@@ -12,6 +12,17 @@ Notes about running a small Dask/Distributed cluster in a single CoCalc project 
    
        dask-worker tcp://192.168.62.218:8786 --nthreads 1 --nprocs 1 --memory-limit 300M
 
+**Tipp:** in each panel of the terminal, there is an icon with a "rocket". Click it to open up a startup initialization script of that very panel. Paste these commands right there, and the next time you start your project and open up that terminal (just keep that tab opened), these 4 commands will be run. That way, your little cluster is always spun up when you work in your project. If there is an issue, run `Ctrl-c` and then `Ctrl-d` to interrupt and exit the running instance. It will respan and run that init command again...
+
 ## Connect with a client
 
-...
+0. Create a Jupyter Notebook, e.g. `dask.ipynb`.
+1. 
+
+## Dashboard
+
+In theory, it should be possible to open this URL to see it, but for unknown reasons the websocket connection fails to work on CoCalc.
+
+Alternatively, create an X11 session (e.g. `dask.x11`) and start chrome (`google-chrome`) or firefox (`firefox`) in the terminal. Then open the dashboard URL. If everything loads up fine, you'll see it here:
+
+<img src="https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/2018-11-29-dask-dashboard-in-chrome-in-x11.png" style="width:100%">
