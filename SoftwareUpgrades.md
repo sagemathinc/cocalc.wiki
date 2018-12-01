@@ -2,7 +2,7 @@ This page contains notes about new software upgrades for the "default" environme
 
 ## 2018-12-01
 
-- (Py3/new+fix) dask 1.0, distributed 1.25, dask-glm 0.2, dask-ml 0.11 -- [CoCalc example](https://share.cocalc.com/share/20e4a191-73ea-4921-80e9-0a5d792fc511/dask.ipynb?viewer=share)
+- (Py3/new+fix) dask 1.0, distributed 1.25, dask-glm 0.2, dask-ml 0.11 -- [CoCalc example](https://share.cocalc.com/share/20e4a191-73ea-4921-80e9-0a5d792fc511/dask.ipynb?viewer=share) -- [Wiki page](https://github.com/sagemathinc/cocalc/wiki/Dask)
 - (Py3/new) [Scikit-Optimize](https://scikit-optimize.github.io/) -- [CoCalc example](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/skopt.ipynb?viewer=share)
 
 
