@@ -1,5 +1,11 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-12-01
+
+- (Py3/upd) dask 1.0, distributed 1.25, dask-glm 0.2, dask-ml 0.11 -- [CoCalc example]()
+- (Py3/new) [Scikit-Optimize](https://scikit-optimize.github.io/) -- [CoCalc example](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/skopt.ipynb?viewer=share)
+
+
 ## 2018-11-28
 
 - (Sage/upd) Sage Development updated to 8.5.beta5
