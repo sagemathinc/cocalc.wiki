@@ -115,14 +115,7 @@ public class HelloWorld {
 
 ### <a name="split-edit"/>Question: I would like a split browser window with code editing in one half and a command line terminal in the other half.
 
-If you're editing a file (e.g., .rb or .c
-or  whatever) --- you can split the frame using the split buttons at upper right in the frame,
-then switch the frame type to "Terminal", and you'll get a terminal next to your file in the same
-directory.  This is exactly like in Emacs when you split a buffer,
-then type M-x shell.  This makes it easy to work with your code with a
-terminal and run it right there...  Here's a screenshot:
-
-![](images/split-edit.png)
+You can open up a terminal next to a code editor panel: https://doc.cocalc.com/terminal.html#terminal-environment-in-split-frame-with-file-editor
 
 ### <a name="octave"/>Question: I would like to use Octave
 
