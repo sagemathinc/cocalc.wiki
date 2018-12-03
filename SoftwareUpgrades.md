@@ -1,5 +1,9 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-12-03
+
+- (Sage/upd) Sage Development updated to 8.5.beta6
+
 ## 2018-12-01
 
 - (Py3/new+fix) dask 1.0, distributed 1.25, dask-glm 0.2, dask-ml 0.11 -- [CoCalc example](https://share.cocalc.com/share/20e4a191-73ea-4921-80e9-0a5d792fc511/dask.ipynb?viewer=share) -- [Wiki page](https://github.com/sagemathinc/cocalc/wiki/Dask)
