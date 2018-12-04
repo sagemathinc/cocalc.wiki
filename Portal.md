@@ -1,4 +1,4 @@
-# The CoCalc Documentation
+# The CoCalc Wiki Portal
 
 Welcome to the CoCalc documentation.   You can [search the entire help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
