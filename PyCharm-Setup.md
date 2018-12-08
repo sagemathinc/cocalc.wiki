@@ -4,7 +4,7 @@
 1. Read and scroll down the terms of service/privacy policy/etc.
 1. Decide if you want to share usage information or not.
 1. Pick a color theme, the brighter "IntelliJ" works best because it fits with the overall bright theme of CoCalc itself. There, you can click the "Skip Remaining and Set Defaults" button.
-   ![](images/cc-pycharm-setup1.png
+   ![](images/cc-pycharm-setup1.png)
 1. "Create new project" or open an existing directory.
    - select a path
    - expand the project interpreter: you can choose how to install packages, to use the global site-directory (**warning:** enabling it significantly prolongs project indexing. It's probably best to **not** enable it, but instead only install those python libs which you really need inside the virtual environment), etc.
