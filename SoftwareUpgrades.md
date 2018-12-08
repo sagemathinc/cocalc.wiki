@@ -1,5 +1,16 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-12-08
+
+- (Julia/upd) Julia 1.0.2 (`julia-1`) and packages CSV, DataFrames, Gadfly, Statistics, LinearAlgebra and GLM in default `julia` 0.7
+- (Software/new) [sqlline](https://github.com/julianhyde/sqlline), JDBC for PostgreSQL and MySQL -- [#3400](https://github.com/sagemathinc/cocalc/issues/3400)
+- (Linux/upd) various updates, only minor version number changes
+- (X11/new) `kgraphviewer` and additional launcher buttons
+- (Py3/upd) graphviz 0.10.1, mxnet 1.3.1, tellurium 2.1.3, jinja2 2.9.6, pymc3 3.5, scikit-image 0.14.1
+- (Py2&3/new) [hmmlearn 0.2.1](https://hmmlearn.readthedocs.io/en/latest/)
+- (Library) new entry [Scikit Image Tutorial](https://github.com/scikit-image/skimage-tutorials) and updates of several entries
+
+
 ## 2018-12-03
 
 - (Sage/upd) Sage Development updated to 8.5.beta6
