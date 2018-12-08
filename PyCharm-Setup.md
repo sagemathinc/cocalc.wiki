@@ -5,3 +5,4 @@
 5. "Create new project" or open an existing directory.
    * select a path
    * expand the project interpreter: you can choose how to install packages, to use the global site-directory, etc.
+6. Now you should see the "Tips of the Day" dialog and it starts indexing the available Python packages. Grab a coffee, this may take a while …
