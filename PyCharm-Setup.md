@@ -1,5 +1,5 @@
 0. PyCharm needs a lot of resources. You might have to apply 1 GB of memory (RAM) upgrades to your project.
-1. make sure the X11 panel is focused (click once) then continue by clicking OK to not import an existing configuration
+1. make sure the X11 panel is focused (click once) then continue by clicking OK to **not** import an existing configuration -- unless of course you have one, or there was an update after you've setup it in the past.
 ![](images/cc-pycharm-new-project.png)
 1. Read and scroll down the terms of service/privacy policy/etc.
 1. Decide if you want to share usage information or not.
