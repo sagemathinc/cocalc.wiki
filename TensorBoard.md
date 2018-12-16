@@ -27,7 +27,7 @@ where you have to replace `4a5f0542-5873-4eed-a85c-a18c706e8bcd` by your project
 
 Note that your TensorBoard viewer will only be available to collaborators on your project, not anybody in the world.
 
-Be sure the version of TensorBoard you're using is compatible with the version of TensorFlow for you Jupyter kernel.  For example, currently (December 2018) if the kernel for your notebook is Python 3 (Anaconda 5), you might need to specify a version of TensorBoard that is not the first one in your PATH:
+Be sure the version of TensorBoard you're using is compatible with the version of TensorFlow for your Jupyter kernel.  For example, currently (December 2018) if the kernel for your notebook is Python 3 (Anaconda 5), you might need to specify a version of TensorBoard that is not the first one in your PATH:
 ```
 ~$ which tensorboard
 /ext/bin/tensorboard
