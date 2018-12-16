@@ -26,3 +26,14 @@ https://cocalc.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/server/6006/
 where you have to replace `4a5f0542-5873-4eed-a85c-a18c706e8bcd` by your project_id, which can see in your browser URL or in project settings. Don't forget to add the trailing slash!
 
 Note that your TensorBoard viewer will only be available to collaborators on your project, not anybody in the world.
+
+Be sure the version of TensorBoard you're using is compatible with the version of TensorFlow for you Jupyter kernel.  For example, currently (December 2018) if the kernel for your notebook is Python 3 (Anaconda 5), you might need to specify a version of TensorBoard that is not the first one in your PATH:
+```
+~$ which tensorboard
+/ext/bin/tensorboard
+~$ anaconda5
+(base) ~$ which tensorboard
+/ext/anaconda5-py3/bin/tensorboard
+(base) ~$ tensorboard --logdir=/home/user/tftest_logs/
+TensorBoard 1.9.0 at http://project-3b9a2993-7ae8-46bd-a4e0-7c5fcc299d78:6006 (Press CTRL+C to quit)
+```
