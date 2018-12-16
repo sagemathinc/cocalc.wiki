@@ -1,5 +1,24 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-12-16
+
+- (Py3)
+  - **new:**
+    - [Google API](https://developers.google.com/api-client-library/python/start/get_started): see our [quickstart notes](https://doc.cocalc.com/examples/google-api.html)
+    - utility libs: [locket](https://github.com/mwilliamson/locket.py) 0.2.0, [partd](https://github.com/dask/partd/) 0.3.9
+  - **updated:** [numpy](http://www.numpy.org/) 1.15.4, [pipenv](https://pipenv.readthedocs.io/en/latest/) 2018.11.26, [MyPy](http://mypy-lang.org/) 0.650 ([release notes](http://mypy-lang.blogspot.com/2018/12/mypy-0650-released.html)), [keras](https://keras.io/) 2.2.4
+- (x11)
+  - new: [QGIS](https://qgis.org), `gnome-system-monitor`, [SAOImage DS9](http://ds9.si.edu/site/Home.html)
+  - updated: PyCharm
+- (software/new): [ROOT](https://root.cern.ch/) version 6.14/06, released 2018-11-05. To work with graphical interface: first, open up an X11 environment, then start ROOT by calling `start-root` in the terminal.
+- (Sage/upd) Sage Development updated to 8.5.rc0
+
+Note about future updates:
+
+- We will remove Julia 0.6.x (0.7 and 1.0 remains for now)
+- Make the `python2` jupyter kernel choice more explicit (System's global version vs. SageMath's)
+
+
 ## 2018-12-08
 
 - (Julia/upd) Julia 1.0.2 (`julia-1`) and packages CSV, DataFrames, Gadfly, Statistics, LinearAlgebra and GLM in default `julia` 0.7
