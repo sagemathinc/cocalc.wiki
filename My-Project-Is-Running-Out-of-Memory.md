@@ -14,6 +14,15 @@ But if you're hitting memory issues and just want more space, [upgrade your proj
 The subscription are [listed here](https://cocalc.com/policies/pricing.html).  For example, for $14/month, you can upgrade from 1GB to 4GB, and have a **lot** more elbow room!  If you're confused or have questions about upgrading, just ask at help@sagemath.com.
 
 ---
+## OOM: out-of-memory events
+
+In case the sum of all memory usages of your project's processes exceed the allowed quota or hit the limit of the host machine, the Linux kernel will switch into "survival mode" and attempts to get rid of large processes. The selection is rather randomly and will be recorded as part of the memory quota management of your project. In case this happens, the only information is about *how many* processes were killed -- not which one in particular.
+
+Usually this means you are running too many processes (too many worksheets, notebooks, etc.) at the same time or you're running a single calculation that is using up too much memory (e.g. a large list, array or matrix, a heavy for-loop that appends data, etc.). Please check your code to understand why this is happening.
+
+Besides that, for Jupyter Notebooks you have to use the "Halt" button to close and terminate the kernel when you are finished working with a notebook. Just closing the tab does not stop it from running and it continues to be active in the background.
+
+---
 
 ## Software specific
 
