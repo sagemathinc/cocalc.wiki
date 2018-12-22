@@ -1,5 +1,22 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+
+## 2018-12-22
+
+- (py3)
+  - **new**: [nbval](https://github.com/computationalmodelling/nbval) for unit-testing Jupyter Notebooks
+- (x11)
+  - **new**: [sqlitebrowser](https://sqlitebrowser.org/)
+  - **updated**: OpenModelica 1.14
+- (software)
+  - SageMath development version 8.5.rc1
+  - we have `sqlite` (version 2) and `sqlite3` (version 3) command line interface on board
+  - Updated [Rust](https://www.rust-lang.org/) to 1.30
+  - broad Linux package update
+- (node/upd): npm 6.50, TypeScript 3.2.2, [prettier](https://prettier.io/blog/2018/11/07/1.15.0.html) from 1.11 to 1.15.3, ...
+- (julia): removing deprecated 0.6 Jupyter kernel
+
+
 ## 2018-12-16
 
 - (Py3)
