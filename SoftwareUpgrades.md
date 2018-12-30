@@ -1,6 +1,16 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2018-12-30
 
+- Sage Development 8.6 beta0
+- Sage 8.5 (not the default yet)
+- (py3/new)
+  - [PyFlux](https://pyflux.readthedocs.io)
+  - [algopy](https://pythonhosted.org/algopy/)
+  - [numdifftool](https://github.com/pbrod/numdifftools)
+  - [xgboost](https://xgboost.readthedocs.io) 0.8.1
+  - [joblib](https://joblib.readthedocs.io)
+  - [qiskit](https://qiskit.org/) ([demo](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/quiskit.ipynb?viewer=share))
 ## 2018-12-22
 
 - (py3)
