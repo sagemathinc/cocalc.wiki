@@ -1,24 +1,16 @@
 # Debugging connectivity issues in CoCalc
 
----
-
-**NOTE to Firefox users**: as of May 2018, Firefox version 59 to 61 are known to have troubles connecting to CoCalc. Please use Chrome/Chromium or Edge instead! [Ticket #2875](https://github.com/sagemathinc/cocalc/issues/2875).
-
-**Update**: The problem with Firefox appears fixed in recent beta `62.0b11 (64-bit)` and nightly `63.0a1 (2018-07-26) (64-bit)`, so you could also try one of those [pre-release versions of Firefox](https://www.mozilla.org/en-US/firefox/channel/desktop/).
-
----
-
 There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cocalc.com).
 
 This FAQ/Help page consists of
-* The 10-Step Process for Debugging Connectivity
+* The 12-Step Process for Debugging Connectivity
 * Question: [I don't see any icons, but everything else works.](#no-icons)
 * Question: [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 * Question: [I see the error message "Timeout while loading CoCalc" instead of the CoCalc landing page.](#load-timeout)
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
-## The 10-Step Process for Debugging Connectivity
+## The 12-Step Process for Debugging Connectivity
 
 Below are some ideas on what to check to diagnose the problem on your side, and most likely fix it:
 
