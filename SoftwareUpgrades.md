@@ -1,5 +1,10 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2019-01-06
+
+* Julia 1.0.3: comes with packages PyPlot, Plots, DifferentialEquations, Compat, LinearAlgebra, GLM, etc. now!
+* Sage development version 8.6.rc0
+
 ## 2018-12-30
 
 - Sage Development 8.6 beta0
