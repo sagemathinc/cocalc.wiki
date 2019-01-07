@@ -14,6 +14,8 @@ The teacher sets a deadline for course payment by the student. The deadline visi
 
 ![](images/cocalc-student-pays-1.png)
 
+If you do NOT see this box, it is likely that your instructor has not checked the appropriate boxes in their course configuration file. Please let your instructor know that you're unable to see the student pay option.
+
 ![](images/cocalc-student-pays-2.png)
 
 ![](images/cocalc-student-pays-3.png)
