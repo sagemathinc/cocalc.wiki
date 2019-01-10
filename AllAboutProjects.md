@@ -16,7 +16,7 @@
    * [How can I move a file from one project to another?](#move-between-projects)
    * [How can I create public projects on CoCalc?](#public)
    * [If I remove myself as a collaborator on a project that I've upgraded, what happens to the upgrade?](#remove-after-upgrade)
-* [How do I restart a project?](#"how-to-restart")
+* [How do I restart a project?](#how-to-restart)
 * [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 * [What can I store in a project?](#storage-space)
 * [In my project list I see some projects archived.
