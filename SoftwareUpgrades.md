@@ -1,5 +1,15 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+## 2019-01-12
+
+* (r): [Rstan](https://mc-stan.org/users/interfaces/rstan) 2.18.2 → [demo worksheet](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/rstan.ipynb?viewer=share), with some setup instructions specific to CoCalc
+* (py2/py3): [PyStan](https://pystan.readthedocs.io/en/latest/index.html) 2.18.1 ([demo](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/smc-build/pystan.ipynb?viewer=share))
+* Julia 1:
+  * JuMP & Ipopt ([demo](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/julia-1-jump.ipynb?viewer=share))
+  * We'll also switch the default version of Julia to be 1.0.x soon!
+* Linux updates, notably bazel 0.21
+* Fonts: ocr-a, ocr-b, [opendyslexic](https://gumroad.com/l/OpenDyslexic), mononoki, comic-neue, linex, roboto, vollkorn, tuffy. [Testing some fonts in LuaTeX](https://share.cocalc.com/share/8baad8828430618da0446ee80d6ebcacb83bba14/fonts-luatex/fonts-in-luatex.pdf?viewer=share)
+
 ## 2019-01-06
 
 * Julia 1.0.3: comes with packages PyPlot, Plots, DifferentialEquations, Compat, LinearAlgebra, GLM, etc. now!
