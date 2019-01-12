@@ -8,7 +8,7 @@ This page contains notes about new software upgrades for the "default" environme
   * JuMP & Ipopt ([demo](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/julia-1-jump.ipynb?viewer=share))
   * We'll also switch the default version of Julia to be 1.0.x soon!
 * Linux updates, notably bazel 0.21
-* Fonts: ocr-a, ocr-b, [opendyslexic](https://gumroad.com/l/OpenDyslexic), mononoki, comic-neue, linex, roboto, vollkorn, tuffy. [Testing some fonts in LuaTeX](https://share.cocalc.com/share/8baad8828430618da0446ee80d6ebcacb83bba14/fonts-luatex/fonts-in-luatex.pdf?viewer=share)
+* Fonts: ocr-a, ocr-b, [opendyslexic](https://gumroad.com/l/OpenDyslexic), mononoki, comic-neue, linex, roboto, vollkorn, tuffy. [Testing some fonts in LuaTeX](https://share.cocalc.com/share/8baad8828430618da0446ee80d6ebcacb83bba14/fonts-luatex/fonts-in-luatex.pdf?viewer=share) ([tex source](https://share.cocalc.com/share/8baad8828430618da0446ee80d6ebcacb83bba14/fonts-luatex/fonts-in-luatex.tex?viewer=share))
 
 ## 2019-01-06
 
