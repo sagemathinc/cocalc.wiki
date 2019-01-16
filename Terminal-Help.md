@@ -1,1 +1,1 @@
-**This page move to https://doc.cocalc.com/terminal.html**
+**This page moved to https://doc.cocalc.com/terminal.html**
