@@ -1,5 +1,30 @@
 This page contains notes about new software upgrades for the "default" environment.
 
+
+## 2019-01-20
+
+- (new) [SageMath](https://sagemath.org) version 8.6 (`sage-8.6`) + Jupyter Kernel available (not the default yet!)
+- (new) [Cadabra2](https://cadabra.science/) _"a field-theory motivated approach to computer algebra"_ available via `cadabra2` or in an [X11 desktop](https://doc.cocalc.com/x11.html) as `cadabra2-gtk` ([screenshot](https://storage.googleapis.com/cocalc-extra/2019-01-19-cadabra2.png))
+- (chg) As announced previously, **Julia version 1** is the **default** now. Symlink `~/bin/julia` to `julia-0.7` if you need to switch back.
+- (new): Julia 1 packages: SymPy, Combinatorics, UnicodePlots, Bokeh and Nemo
+- (py3):
+  - new:
+    - [surprise](http://surpriselib.com/) 1.0.6
+    - [python-twitter](https://github.com/bear/python-twitter) 3.5
+    - [mlrose 1.0](https://mlrose.readthedocs.io/): Machine Learning, Randomized Optimization and SEarch. [example](https://cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/py3-mlrose.ipynb?viewer=share)
+  - updates:
+    - [sphinx](http://www.sphinx-doc.org/en/master/) 1.8.3
+    - [statsmodels](https://www.statsmodels.org/stable/index.html) 0.9.0 + [patsy](https://patsy.readthedocs.io/en/latest/) 0.5.1 fixing some problems with formulas
+    - [pymc3](https://docs.pymc.io/) 3.6
+    - distributed 1.25.2
+    - [Cython](https://cython.org) 0.29.2
+    - llvmlite 0.27.0 & [numba](http://numba.pydata.org/) 0.42.0
+    - [xarray](http://xarray.pydata.org/en/stable/) 0.11.2
+    - [quandl](https://www.quandl.com/tools/python) 3.4.5
+    - [plotly](https://plot.ly/python/) 3.5.0
+    - [apache-libcloud](https://libcloud.apache.org/) 2.4.0
+    - [black](https://github.com/ambv/black) 18.9b0
+
 ## 2019-01-12
 
 * (r): [Rstan](https://mc-stan.org/users/interfaces/rstan) 2.18.2 → [demo worksheet](https://share.cocalc.com/share/b9bacd7b-6cee-402c-88ed-9d74b07f29a1/rstan.ipynb?viewer=share), with some setup instructions specific to CoCalc
