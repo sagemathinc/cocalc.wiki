@@ -444,11 +444,11 @@ and fix whatever error you see.  Also look at log files in `~/.smc/sage_server/`
 
 ### <a name="anaconda-sage"/> Question: How do I install some software into my own Anaconda environment in CoCalc?
 
-see https://github.com/sagemathinc/cocalc/wiki/How-to-Install-Python-Packages-into-CoCalc/#anaconda-install
+see https://doc.cocalc.com/howto/install-python-lib.html#anaconda-install
 
 ### <a name="anaconda-jupyter"/> Question: How do I configure a Jupyter kernel for my custom Anaconda environment?
 
-see https://github.com/sagemathinc/cocalc/wiki/How-to-Install-Python-Packages-into-CoCalc/#anaconda-jupyter
+see https://doc.cocalc.com/howto/install-python-lib.html#anaconda-jupyter
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?
 
