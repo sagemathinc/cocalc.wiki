@@ -44,7 +44,8 @@ To get started, you need to create an SSH key pair, consisting of a public key a
 [here](https://github.com/sagemathinc/cocalc/wiki/AllAboutProjects#-question-how-do-i-create-publicprivate-keys-so-that-i-can-ssh-into-my-project).
 
 Then use one of the options below in a command-line terminal on your computer to copy the file into your project. Exact command syntax may vary depending on your computer's operating system.
-For more information on setting up and using SSH with CoCalc, see [this tutorial](http://blog.sagemath.com/cocalc/2017/09/08/using-ssh-with-cocalc.html).
+
+**For more information on setting up and using SSH with CoCalc, see [this tutorial](http://blog.sagemath.com/cocalc/2017/09/08/using-ssh-with-cocalc.html).**
 
 
 1\. Use `scp fromfile project:tofile` from a command shell on your local computer.
