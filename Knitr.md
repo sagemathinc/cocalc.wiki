@@ -1,1 +1,1 @@
-**this (essentially) moved to https://doc.cocalc.com/latex.html#how-to-work-with-knitr-sagetex-or-pythontex**
+**this (essentially) moved to https://doc.cocalc.com/latex.html#knitr**
