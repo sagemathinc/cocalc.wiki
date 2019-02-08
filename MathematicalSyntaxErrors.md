@@ -1,4 +1,4 @@
-# CoCalc: The Top Mathematical Syntax Errors in Sage
+# The Top Mathematical Syntax Errors in Sage
 
 This page is for help with the mathematical syntax used in Sage generally, and in particular inside [CoCalc](https://cocalc.com).
 There is a [highly related page](sagews)
