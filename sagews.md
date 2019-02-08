@@ -1,4 +1,4 @@
-# CoCalc Worksheet (and User Interface) Help
+# Sage Worksheet (and User Interface) Help
 
 This page is for help when using worksheets in [CoCalc](https://cocalc.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
