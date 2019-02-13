@@ -29,8 +29,6 @@
 
 * [How to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
-* [An excellent tutorial about CoCalc's course management system](https://tutorial.cocalc.com/).
-
 * SageMath help **in a language other than English**: You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English).
 
 * Advanced:
