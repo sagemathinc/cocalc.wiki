@@ -1,22 +1,21 @@
 This is a (partial) list of features of CoCalc.
 
-* Worksheets: Sage, Python, R, GAP, Pari, etc.
-  (use the default_mode command to set a worksheet mode)
-
+* Sage Worksheets: Sage, Python, R, GAP, Pari, etc. -- https://doc.cocalc.com/sagews.html
+  * use the default_mode command to set a worksheet mode
   * Realtime synchronization of all document types
 
-* IPython notebooks
+* Jupyter notebooks -- https://doc.cocalc.com/jupyter.html
 
   * real-time synchronized editing
   * also an unmodified vanilla mode
 
-* Latex editor
+* Latex editor -- https://doc.cocalc.com/latex.html
 
   * real-time synchronized editing
   * with inverse and forward search
   * customizable builder (pdflatex, luatex, xelatex)
 
-* Color xterm
+* Color xterm -- https://doc.cocalc.com/terminal.html
 
   * full linux shell
   * customizeable color scheme
@@ -24,16 +23,15 @@ This is a (partial) list of features of CoCalc.
   * persistent sessions across log-ins
   * synchronization between collaborators
 
-* Linux/UNIX environment
+* Linux/UNIX environment -- https://doc.cocalc.com/software.html
 
+  * Ubuntu Linux based software stack -- https://cocalc.com/doc/software.html
   * Feel at home with all the GNU utilities
   * Compile C/C++ programs
 
 * Document viewer
 
   * view documents which are supported by the browser, e.g. pdf, svg, ...
-
-* Projects run in Ubuntu 15.10 VM
 
 
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Features)](https://github.com/igrigorik/ga-beacon)
