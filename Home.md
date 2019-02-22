@@ -39,8 +39,7 @@
    * The [CoCalc Developer FAQ](Developer-FAQ)
    * [Using the GUI debugger PUDB with Sage](https://github.com/sagemathinc/cocalc/wiki/Using-a-GUI-Python-Debugger-with-Sage-(PUDB)) 
    * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
-   * Two Google Groups:
-      * For users: [Google Group for CoCalc](https://groups.google.com/forum/#!forum/cocalc).
+   * Google Group for users: [Google Group for CoCalc](https://groups.google.com/forum/#!forum/cocalc).
 
 
 **Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com). In your email, please include a link to any relevant projects and/or files.
