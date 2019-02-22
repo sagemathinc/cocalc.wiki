@@ -41,7 +41,7 @@
    * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
    * Two Google Groups:
       * For users: [Google Group for CoCalc](https://groups.google.com/forum/#!forum/cocalc).
-      * For developers: [Google Group for CoCalc developers](https://groups.google.com/forum/#!forum/sage-cloud-devel).
+
 
 **Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com). In your email, please include a link to any relevant projects and/or files.
 
