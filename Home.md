@@ -67,9 +67,7 @@ Another companion tutorial providing an introduction to programming with Sage an
 
 * There is a [SageMath Blog](http://sagemath.blogspot.com/) on blogspot.
 
-* GooglePlus:
-   * [CoCalc Page](https://plus.google.com/117696122667171964473/posts)
-   * [William Stein's Page](https://plus.google.com/115360165819500279592/posts)
+* Follow [@cocalc_com](https://twitter.com/cocalc_com) on Twitter!
 
 * William Stein's [Twitter Feed](https://twitter.com/wstein389) is mostly about CoCalc.
 
