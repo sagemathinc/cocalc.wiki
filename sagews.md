@@ -1,15 +1,9 @@
 # Sage Worksheet (and User Interface) Help
 
+**NOTE: This page is being migrated to the CoCalc User Manual section on Sage Worksheets: https://doc.cocalc.com/sagews.html**
+
 This page is for help when using worksheets in [CoCalc](https://cocalc.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
-**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
-
-**Note:** A worksheet is a file ending in `.sagews` and is subdivided into cells. Each cell has an input region and an output region, which might be 0, 1, 2, or many lines long. The input can be mathematical, in the Sage syntax, or it could be in many other formats, including `markdown`, `html`, R, and so forth.
-
-* [How do I create a Sage worksheet in CoCalc?](#create-worksheet)
-* [I think I've made a major mistake! How do I revert/undo changes?](#revert-undo)
-* [I did xyz and now I have this huge error message! Why?](#huge-message)
-* [Hitting Shift+Enter does not evaluate the cell. Nothing happens!](#shift-enter)
 * [How can I get help for a command, if I've remembered the name of that command?](#help-with-name)
 * [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
 * [How can I get the source code for a command?](#source-for-command)
@@ -52,34 +46,6 @@ This page is for help when using worksheets in [CoCalc](https://cocalc.com). The
 * [Can I split the editor into two? So that I can look at one region while working on another region?](#split-editor)
 * [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
-
-### <a name="create-worksheet" /> Question: How do I create a Sage worksheet in CoCalc?
-
-You can one create by clicking the "+New" icon from any project, and then "Sage worksheet" (or by making a file whose name ends in `.sagews`).
-
-### <a name="revert-undo" /> Question: I think I've made a major mistake! How do I revert/undo changes?
-
-One of the most amazing things about CoCalc is that it will keep all versions of all of your files. This means that you can revert back to previous versions easily, and this can be a life-safer in the event of a catastrophic mistake.
-
-From any worksheet, click on Timetravel. There is a sliding bar, but it can be very hard to see. Look under the orange button marked "Revert live version to this", and you'll see the slider.
-
-Using the slider, look at all the versions. Find the revision that you want and then click "Revert live version to this."
-
-Also for tiny changes, control+Z (or command+Z on a mac) will give you an instantaneous undo.
-
-### <a name="huge-message" /> Question: I did xyz and now I have this huge error message! Why?
-
-In almost all cases, when something incorrect is inputted into Sage, an extremely long error message appears. This many-lined report can be extremely intimidating, and even moderately experienced Sage users might not know what to make of it.
-
-This is actually called a "stack trace" and it is very useful to experienced programmers, who can use it to locate a bug very rapidly. However (for new users) it can be very intimidating. The key is to realize that **the last line of the error message is usually the most useful.** 
-
-Whenever you have a huge error message, start with the very last line. That's often all you need. Alternatively, some users find it easier to ignore the error message entirely, read their own code, and figure out what is wrong themselves.
-
-### <a name="shift-enter"/> Question: Hitting shift+enter does not evaluate the cell. Nothing works!
-
-Furthermore, the shift key does capitalize letters, but it just behaves like the enter button when I hit shift+enter.
-
-**Answer:** Make sure that the file you have open ends in `.sagews` exactly. If not, close the editor tab, rename the file to end in `.sagews` and open it again. The file acts as a Sage Worksheet only if it ends in `.sagews` **exactly**.
 
 
 ### <a name="help-with-name"/> Question: How can I get help for a command, if I've remembered the name of that command?
