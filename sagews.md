@@ -4,7 +4,6 @@
 
 This page is for help when using worksheets in [CoCalc](https://cocalc.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
-* [How long are definitions saved in a .sagews file?](#defns-saved)
 * [Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?](#search-wiki)
 * [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
@@ -44,23 +43,6 @@ This page is for help when using worksheets in [CoCalc](https://cocalc.com). The
 * [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
 
-
-### <a name="defns-saved"/> Question: How long are definitions saved in a .sagews file?
-
-Definitions are stored in the worksheet process
-and are retained until that process terminates.
-The worksheet process may end by itself, for example when "Restart"
-is clicked at the top
-of the .sagews file.
-It is also terminated when
-the sage worksheet server terminates or is restarted,
-when the project is stopped or restarted,
-and when the host virtual machine restarts.
-
-Projects are stopped after some number of hours of non-interactive use, determined by the "Idle timeout" on project Settings and configuration (wrench icon). If your project is on a free server, it will be stopped whenever the Google pre-emptible server instance restarts, typically once per 24 hours.
-For more information, see [[What is an "idle timeout?|AllAboutProjects#idle-timeout]]
-
-Sage built-in functions `save`, `load`, `save_session` and `load_session` are quite useful for saving and restoring state. See [Loading and saving sessions and listing all variables](http://doc.sagemath.org/html/en/reference/misc/sage/misc/session.html).
 
 ### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?
 
