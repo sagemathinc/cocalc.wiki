@@ -232,18 +232,18 @@ which correctly computes the answer $x=117$ and $y=270$.
 When using Sage, we should be very careful not to capitalize the built-in functions. For example, the following code is correct:
 
 ```
-print sin(pi/4)
-print ln(e^3)
-print sqrt(60)
-print arctan(1)
+print(sin(pi/4))
+print(ln(e^3))
+print(sqrt(60))
+print(arctan(1))
 ```
 
 While the following code is incorrect, because the initial letters of the built-in functions have been (illegally) capitlized.
 ```
-print Sin(pi/4)
-print Ln(e^3)
-print Sqrt(60)
-print Arctan(1)
+print(Sin(pi/4))
+print(Ln(e^3))
+print(Sqrt(60))
+print(Arctan(1))
 ```
 
 By the way, if you look in most calculus textbooks, you will see that it is a long-standing tradition not to capitalize those initial letters.
@@ -433,9 +433,9 @@ Here is an example. The following code
 ```
 y = find_root( x^x == 7, 1, 4 )
 
-print "After searching numerically, for a real number x inside the interval 1 < x < 4, Sage has determined that the solution to x^x=7 is given by ", y
+print("After searching numerically, for a real number x inside the interval 1 < x < 4, Sage has determined that the solution to x^x=7 is given by ", y)
 ```
-is legal if typed on two lines: a line beginning with `y = find_root(`, a blank line, and a line beginning with `print "After`. However, if you break up that large quote among two or more different lines, then Sage will respond with an error message. Nonetheless, on a printed page, it might be entirely necessary to break up that line, so that the code can fit on the line.
+is legal if typed on two lines: a line beginning with `y = find_root(`, a blank line, and a line beginning with `print("After`. However, if you break up that large quote among two or more different lines, then Sage will respond with an error message. Nonetheless, on a printed page, it might be entirely necessary to break up that line, so that the code can fit on the line.
 
 One compromise is to type instead
 ```
@@ -470,14 +470,14 @@ def newton_method(f, x_old, max_iterate = 10, verbose=False):
     for j in range(0, max_iterate):
         ratio = f(x_old) / f_prime(x_old)  
         x_new = x_old - ratio    
-        if (verbose==True):    
+        if (verbose is True):    
                  print "iteration=", j
                  print "x_old=", x_old
                  print "f(x)=", f(x_old)
                  print "f’(x)=", f_prime(x_old)
                  print "ratio=", ratio
                  print "x_new=", x_new
-                 print
+                 print()
         x_old = N(x_new)
     return x_old
 ```
