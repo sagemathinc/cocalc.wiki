@@ -4,6 +4,12 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 **NOTE (Nov 2017):** It has been too hard to maintain this page, so it is very incomplete at present.
 
+## Spring 2019
+
+(... this is very incomplete)
+
+* [GCB535: Introduction to Bioinformatics](https://www.med.upenn.edu/bgs/user_docs/GCB535_2019_Syllabus.md.pdf) - UPenn 
+
 ## Fall/Winter 2018
 
 (... there is a lot of activity)
