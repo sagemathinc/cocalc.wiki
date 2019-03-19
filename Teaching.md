@@ -9,6 +9,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 (... this is very incomplete)
 
 * [GCB535: Introduction to Bioinformatics](https://www.med.upenn.edu/bgs/user_docs/GCB535_2019_Syllabus.md.pdf) - UPenn 
+* [Mathematics for Life Scientists](https://ccle.ucla.edu/course/view/19W-LIFESCI30A-1) - UCLA
 
 ## Fall/Winter 2018
 
