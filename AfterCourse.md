@@ -1,1 +1,1 @@
-**This page has moved to https://doc.cocalc.com/teaching-after-course.html#id3.**
+**This page has moved to https://doc.cocalc.com/teaching-after-course.html#student-access-after-course-ends.**
