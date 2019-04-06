@@ -29,7 +29,7 @@ See [student pay](student-pay#i-am-a-student-and-the-teacher-requires-students-t
 
 ## Can I keep using my CoCalc account and project after this course ends?
 
-See [AfterCourse](AfterCourse).
+See [AfterCourse](https://doc.cocalc.com/teaching-after-course.html#student-access-after-course-ends).
 
 ## What exactly happens when assignments or handouts are distributed to students?
 
