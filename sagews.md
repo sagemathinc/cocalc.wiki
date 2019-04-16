@@ -4,7 +4,6 @@
 
 This page is for help when using worksheets in [CoCalc](https://cocalc.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
-* [Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?](#search-wiki)
 * [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
@@ -42,13 +41,6 @@ This page is for help when using worksheets in [CoCalc](https://cocalc.com). The
 * [Can I split the editor into two? So that I can look at one region while working on another region?](#split-editor)
 * [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
-
-
-### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?
-
-Certainly. [Click here](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
-
-Alternatively, the [Index Page](Home) is like a table of contents.
 
 ### <a name="sell-my-book"/> Question: Is there an online or printed book where I can find some nice examples of doing math in Sage?
 
