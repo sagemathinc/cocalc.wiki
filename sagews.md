@@ -4,7 +4,6 @@
 
 This page is for help when using worksheets in [CoCalc](https://cocalc.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
-* [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
    * [How do I insert a new cell between two existing cells in a Sage worksheet?](#simple-insert)
@@ -41,10 +40,6 @@ This page is for help when using worksheets in [CoCalc](https://cocalc.com). The
 * [Can I split the editor into two? So that I can look at one region while working on another region?](#split-editor)
 * [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
-
-### <a name="sell-my-book"/> Question: Is there an online or printed book where I can find some nice examples of doing math in Sage?
-
-Yes! There is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 ### <a name="vanished-input"/> Question: All the input to one of the cells has suddenly vanished! How do I make it visible again?
 
