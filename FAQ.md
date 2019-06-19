@@ -18,6 +18,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [Is it possible to nest cells in a CoCalc document (e.g., a sagews)?](#nestcells)
 * [Can I split the CoCalc browser tab to view two files, and not just two views of the same file?](#split-screen)
 * [How long can a project be idle before it is sent to long term storage?](#idle-archive)
+* [How can I use Vim inside a terminal? some shortcuts are grabbed by the browser.](#vim-terminal)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -126,6 +127,16 @@ This is not currently possible, except by opening two browser tabs. That said, w
 ### <a name="idle-archive"/> How long can a project be idle before it is sent to long term storage?
 
 The current setting is for idle projects to be archived after **31 days**. That number could change, as needed.
+
+### <a name="vim-terminal"/> How can I use Vim inside a terminal? some shortcuts are grabbed by the browser.
+
+One way is to change the keys vim responds to. Place the following in your $HOME/.vimrc:
+```
+" When running cocalc under firefox ctrl-w (close tab/window) is unavailable. Remap it to ctrl-e
+nnoremap <C-e> <C-w>
+" Likewise remap the completion (new window) to ctrl-f
+inoremap <C-f> <C-n>
+```
 
 ### <a name="no-answer"/> What if my question isn't answered above?
 
