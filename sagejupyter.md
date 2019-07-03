@@ -92,18 +92,7 @@ Then, in order to see the configurator, you have to open an ipynb file. Click on
 
 ### <a name="template" /> Question: How can I customize the default Jupyter kernel or template?
 
-Overall, your default kernel will be whatever kernel you last explicitly selected.
-
-You can also create templates for files in a given project to customize how your initial Jupyter notebooks all look (and what kernel they use) in a given project.  Just make a file `~/templates/linux/default.ipynb`.  For example, do this in a terminal:
-
-```
-cd; mkdir -p templates/linux/; open templates/linux
-```
-
-then create a file `default.ipynb`.     Set the kernel to anything you want, and save the file.  
-Now any jupyter notebook you create will have that kernel.   Of course, you can further customize this file however you want.  The same templates work for any file type, by the way.
-
-See https://github.com/sagemathinc/cocalc/issues/424
+This content has been moved to the CoCalc user manual: https://doc.cocalc.com/jupyter.html
 
 ### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel in a Sage Worksheet
 
