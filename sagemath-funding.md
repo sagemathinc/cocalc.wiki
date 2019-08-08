@@ -1,6 +1,8 @@
 ## Making tax-deductible donations to fund SageMath development
 
-If you would like to make a tax-deductible donation to support the development of SageMath see the University of Washington's [Sage Foundation Donation Page](https://www.washington.edu/giving/make-a-gift/?page=make&Code=MATSAG). Contact UW Professor William Stein at wstein@uw.edu for more information.
+~~If you would like to make a tax-deductible donation to support the development of SageMath see the University of Washington's [Sage Foundation Donation Page](https://www.washington.edu/giving/make-a-gift/?page=make&Code=MATSAG). Contact UW Professor William Stein at wstein@uw.edu for more information.~~
+
+**Update Summer 2019:** This UW foundation no longer exists.
 
 The Sage Foundation budget pays for things like the SageMath booth at the Joint Mathematics Meetings, some travel towards Sage Days workshops (especially when grants can't cover the travel, due to US-citizen-only restrictions for some grants), significant student work on SageMath (usually paid at \$20/hour), etc...
 
