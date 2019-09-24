@@ -8,7 +8,7 @@
 
 * **What files are supported by TimeTravel?** Editing any file with a CoCalc editor will provide a TimeTravel history. That includes most files you work with in CoCalc: Sage worksheets, modern Jupyter notebooks, markdown, LaTeX, courses, task lists, stopwatches (.time files) and any text file opened in a CoCalc editor window. If there is a `TimeTravel` button showing above the edit area, TimeTravel is available.
 
-* **What changes are not recorded by TimeTravel?** Updates to a Jupyter notebook file (.ipynb) using the Classical notebook are not in TimeTravel. Any changes you make to a file outside of the CoCalc editor will not be in TimeTravel (unless you happen to open the file in a CoCalc editor with those changes).
+* **What changes are not recorded by TimeTravel?** Any changes you make to a file outside of the CoCalc editor will not be in TimeTravel (unless you happen to open the file in a CoCalc editor with those changes).
 
 * **How often does TimeTravel save a new revision of a file I am editing?** Edits are recorded whenever you type, then pause for about 2-seconds.  All edits are stored forever. 
 
