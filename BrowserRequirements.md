@@ -8,5 +8,3 @@ We support the latest versions of Google Chrome, Chromium, Firefox, Safari, and 
 
 There could be several [other reasons why cocalc isn't functioning properly](https://github.com/sagemathinc/cocalc/wiki/Troubleshooting) for you, including browser extensions,
 very slow connections, etc.
-
-Upon loadin
