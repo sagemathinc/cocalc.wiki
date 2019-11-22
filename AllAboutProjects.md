@@ -269,7 +269,7 @@ Use the `ssh-keygen` command to generate a key pair. (You can do `man ssh-keygen
 
 __Example (OS X or Linux).__ On your local computer, do
 ```
-ssh-keygen -t ed_25519
+ssh-keygen -t ed25519
 ```
 You may optionally provide a nontrivial passphrase when prompted, which would make it so that even if somebody has a copy of your private key, then they can't use it without knowing that passphrase.
 After the command completes, you should have these two files in your
