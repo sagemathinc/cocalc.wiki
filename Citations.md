@@ -1,5 +1,23 @@
 This is a list of articles citing CoCalc, or articles that were created with CoCalc.  There were far more that were created using CoCalc than are listed here.  Email help@sagemath.com if you cite CoCalc, or just add your paper here, and cite [CoCalc this way](LegalPermissions#citations).
 
+## types of mentions
+
+-  write about CoCalc as an online platform for collaborative science or for teaching
+-  acknowledge CoCalc as facilitating the research being written about
+-  point to documents made public on the CoCalc share server
+-  accompanying data/notebook to a publication, where authors suggest trying it on CoCalc
+-  acknowledge CoCalc for making software available system-wide
+-  include CoCalc as a bibliography item
+
+## mixed
+
+* Vincent Delecroix, Johannes Schmitt, Jason van Zelm, **admcycles - a Sage package for calculations in the
+  tautological ring of the moduli space of stable curves.**,  preprint, 2020-02-06, https://arxiv.org/abs/2002.01709
+
+* Diana Davis, Samuel Lelièvre, **Periodic paths on the pentagon, double pentagon and golden L.**, preprint, 2018-10-29, https://arxiv.org/abs/1810.11310
+
+## unsorted
+
 * Bharathwaj Palvannan, **Height one specializations of Selmer groups** http://arxiv.org/abs/1510.08386
 
 * Mani Chandra, Charles F. Gammie, Francois Foucart and Eliot Quataert, **An Extended Magnetohydrodynamics Model for Relativistic Weakly Collisional Plasmas**, The Astrophysical Journal 810/2, 2015, http://iopscience.iop.org/article/10.1088/0004-637X/810/2/162/pdf
