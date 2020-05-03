@@ -37,7 +37,7 @@ When writing a research paper, a conference talk, or a book, it is very helpful 
 @manual{sage,
   Key          = {CoCalc},
   Author       = {SageMath, Inc.},
-  Title        = {CoCalc Collaborative Computation Online},
+  Title        = {CoCalc Collaborative Calculation Online},
   note         = {{\tt https://cocalc.com/}},
   Year         = {2016},
 }
