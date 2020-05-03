@@ -16,6 +16,12 @@ This is a list of articles citing CoCalc, or articles that were created with CoC
 
 * Diana Davis, Samuel Lelièvre, **Periodic paths on the pentagon, double pentagon and golden L.**, preprint, 2018-10-29, https://arxiv.org/abs/1810.11310
 
+## sharing computational files
+
+* Abramowicz, M., Bejger, M., Gourgoulhon, É. et al. **A Galactic centre gravitational-wave Messenger.** Sci Rep 10, 7054 (2020). https://doi.org/10.1038/s41598-020-63206-1
+
+
+
 ## unsorted
 
 * Bharathwaj Palvannan, **Height one specializations of Selmer groups** http://arxiv.org/abs/1510.08386
