@@ -16,7 +16,7 @@ Zero configuration: start one of the project types and you are ready to go.
 
 Backup:
 
-All your data is periodically saved (technical term: "snapshot") and stored (+ encrypted??) off-site.
+All your data is periodically saved (technical term: "snapshot") and stored off-site.
 This is like a safety net for everything you do and run.
 
 On top of that, you can use established revision control systems like Git, Mercurial, SVN, ...
