@@ -1,4 +1,17 @@
-This is a list of articles citing CoCalc, or articles that were created with CoCalc.  There were far more that were created using CoCalc than are listed here.  Email help@sagemath.com if you cite CoCalc, or just add your paper here, and cite [CoCalc this way](LegalPermissions#citations).
+This is a list of articles citing CoCalc, or articles that were created with CoCalc.  There were far more that were created using CoCalc than are listed here.  Email help@cocalc.com if you cite CoCalc, or just add your paper here, and cite [CoCalc this way](LegalPermissions#citations).
+
+## Cite CoCalc
+
+In reverse, if you're citing CoCalc, follow somehow along this
+
+```
+@online{CoCalc,
+  author = {{Sagemath, Inc.}},
+  title = {{CoCalc} – Collaborative Calculation and Data Science},
+  year = 2020,
+  url = {https://cocalc.com},
+}
+```
 
 ## types of mentions
 
