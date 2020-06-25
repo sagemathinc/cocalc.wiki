@@ -9,7 +9,7 @@ In reverse, if you're citing CoCalc, follow somehow along this
   author = {{Sagemath, Inc.}},
   title = {{CoCalc – Collaborative Calculation and Data Science}},
   year = 2020,
-  url = {https://cocalc.com},
+  note = {\url{https://cocalc.com}},
 }
 ```
 
