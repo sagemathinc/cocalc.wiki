@@ -40,3 +40,7 @@ You should see the React logo and the instructions "Edit src/App.js and save to 
     https://cocalc.com/f94be775-2007-4c48-a152-e5e9ee2a8569/port/3000
 ```
 to see the new version of the page.
+
+## Caveat
+
+- Hot module reloading doesn't work, because the websocket connection isn't properly created. This [bug](https://github.com/facebook/create-react-app/issues/5280) is relevant.
