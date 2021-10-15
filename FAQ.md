@@ -95,17 +95,7 @@ In both cases, the terminal file, the session and chat is still there and you di
 
 ### <a name="clock-is-off"/> CoCalc keeps saying that my clock is off. What should I do?
 
-Here are some things to try:
-* Check system time on your computer and make sure it matches correct time for your timezone.
-* If you recently moved to a different timezone, check whether you have set your computer's clock manually rather than automatically detecting your current timezone. Try setting your computer to automatically connect to a time server.
-* Restart your web browser.
-* Try a different web browser.
-* Reboot your computer.
-
-If none of the above helps, visit this link: http://browserspy.dk/date.php and take a screenshot of all the "Date and Time Information" output. Then email the screenshot to [help@sagemath.com](mailto://help@sagemath.com) along with the following information:
-* your computer's operating system name and version
-* browser name and version
-* city where you are connecting from.
+See the CoCalc troubleshooting guide: [CoCalc says your clock is off](https://cocalc.com/projects/e0324a25-7558-47d8-aa65-0eb87b8c74fd/files/tax/2021/IL/2021-10-12-IL-tax-account-info.pdf)
 
 ### <a name="invexp"/> I created an account with the same email used to invite me to collaborate on a project. However, when I follow the link to open the project, I get the following message, "Showing only public files".
 
