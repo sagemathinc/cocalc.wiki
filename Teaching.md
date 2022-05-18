@@ -1,5 +1,7 @@
 ## CoCalc in Teaching
 
+**This is no longer updated.**  It's both hard to keep up to date using public info, and potentially conflicts with privacy requirements when we use non-public info, making this complicated.
+
 If you'd like your course listed, send us an email at help@sagemath.com.  
 
 **NOTE (Nov 2017):** It has been too hard to maintain this page, so it is very incomplete at present.
