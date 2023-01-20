@@ -41,7 +41,7 @@ Here are some examples:
 Define the mode in a sage cell, as follows:
 ```
 import pandas as pd
-from StringIO import StringIO
+from io import StringIO
 def csv_table(str):
     print(pd.read_csv(StringIO((str)),index_col = 0))
 ```
